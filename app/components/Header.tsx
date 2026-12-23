@@ -175,7 +175,7 @@ export default function Header() {
 			<div
 				id="site-navigation-overlay"
 				aria-hidden={!isMenuOpen}
-				className={`fixed inset-0 z-40 w-full h-dvh transition-opacity duration-300 ${
+				className={`fixed inset-0 z-40 w-full h-dvh transition-opacity duration-200 ease-out ${
 					isMenuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
 				}`}
 			>
@@ -189,11 +189,15 @@ export default function Header() {
 								return (
 									<div
 										key={title}
-										style={{ transitionDelay: isMenuOpen ? `${i * 100}ms` : '0ms' }}
-										className={`relative -mt-px first-of-type:mt-0 hover:z-10 focus-within:z-10 transition-[transform,opacity] duration-700 ease-out motion-reduce:transition-none ${
+										style={{
+											transitionDelay: isMenuOpen ? `${60 + i * 55}ms` : '220ms',
+											transitionDuration: isMenuOpen ? '420ms' : '0ms',
+											transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)',
+										}}
+										className={`relative -mt-px first-of-type:mt-0 hover:z-10 focus-within:z-10 transition-[transform,opacity] will-change-[transform,opacity] motion-reduce:transition-none ${
 											isMenuOpen
 												? 'translate-x-0 opacity-100'
-												: '-translate-x-8 opacity-0 motion-reduce:translate-x-0'
+												: '-translate-x-4 opacity-0 motion-reduce:translate-x-0'
 										}`}
 									>
 										<Link
