@@ -25,7 +25,7 @@ export default function IntroPreviewSection() {
 
 						<div className="flex items-center justify-between gap-6 pt-4">
 							<Link href="/about" variant="text" arrow="right" className="text-base">
-								Learn More About Me
+								Learn About Me
 							</Link>
 							<Flash aria-hidden="true" className="w-16 h-16 shrink-0 opacity-85" />
 						</div>
@@ -47,7 +47,7 @@ export default function IntroPreviewSection() {
 
 						<div className="flex items-center justify-between gap-6 pt-4 relative z-10">
 							<Link href="/process" variant="text" arrow="right" className="text-base">
-								Learn More About My Process
+								Find Out About My Process
 							</Link>
 							<SolidBlob aria-hidden="true" className="w-16 h-16 shrink-0 opacity-85" />
 						</div>

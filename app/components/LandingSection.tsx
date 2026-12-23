@@ -49,11 +49,13 @@ export default function LandingSection() {
 							</h1>
 							<div className="hidden md:flex flex-wrap items-center gap-3">
 								<Button
-									href="#featured-projects"
+									href="#overview"
 									size="large"
-									EndIcon={<DownArrowIcon className="w-4" />}
+									EndIcon={
+										<DownArrowIcon className="w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
+									}
 								>
-									Featured Work
+									Explore More
 								</Button>
 							</div>
 						</div>
