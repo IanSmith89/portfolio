@@ -59,6 +59,8 @@ export default function Header() {
 	}, [])
 
 	const closeMenu = () => {
+		document.documentElement.style.overflow = ''
+		document.body.style.overflow = ''
 		setIsMenuOpen(false)
 	}
 
