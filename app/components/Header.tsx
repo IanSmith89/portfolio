@@ -189,15 +189,9 @@ export default function Header() {
 								return (
 									<div
 										key={title}
-										style={{
-											transitionDelay: isMenuOpen ? `${60 + i * 55}ms` : '220ms',
-											transitionDuration: isMenuOpen ? '420ms' : '0ms',
-											transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)',
-										}}
-										className={`relative -mt-px first-of-type:mt-0 hover:z-10 focus-within:z-10 transition-[transform,opacity] will-change-[transform,opacity] motion-reduce:transition-none ${
-											isMenuOpen
-												? 'translate-x-0 opacity-100'
-												: '-translate-x-4 opacity-0 motion-reduce:translate-x-0'
+										style={isMenuOpen ? { animationDelay: `${45 + i * 50}ms` } : undefined}
+										className={`relative -mt-px first-of-type:mt-0 hover:z-10 focus-within:z-10 ${
+											isMenuOpen ? 'menu-link-enter' : ''
 										}`}
 									>
 										<Link
