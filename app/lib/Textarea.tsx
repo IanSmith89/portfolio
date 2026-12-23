@@ -17,18 +17,18 @@ export default function TextArea({
 	...rest
 }: InputProps) {
 	const borderClasses = error
-		? 'border-red focus:border-red focus:ring-red'
-		: 'border-transparent focus:border-indigo focus:ring-indigo dark:focus:border-teal dark:focus:ring-teal'
+		? 'border-red focus:border-red focus:ring-1 focus:ring-red'
+		: 'border-line-strong focus:border-accent focus:ring-1 focus:ring-accent'
 
 	return (
-		<div className={`w-full mb-4 ${className}`}>
+		<div className={`w-full mb-3.5 ${className ?? ''}`}>
 			<FormLabel htmlFor={name}>{label}</FormLabel>
 			<div className="relative">
 				<textarea
 					ref={ref}
 					{...rest}
 					aria-describedby={`${name}-helper`}
-					className={`py-3 px-4 block w-full rounded-lg text-sm bg-white/60 hover:bg-white/75 focus:bg-white/75 focus:border dark:bg-white/20 dark:hover:bg-white/25 dark:focus:bg-white/25 ${borderClasses}`}
+					className={`p-3 block w-full rounded-[2px] text-sm bg-surface text-ink placeholder:text-ink-muted/60 border focus:outline-none transition-colors ${borderClasses}`}
 					id={name}
 					name={name}
 				/>
@@ -55,8 +55,8 @@ export default function TextArea({
 			</div>
 			{helperText ? (
 				<p
-					className={`text-xs mt-1${
-						error ? ' text-red-700 dark:text-red-300' : 'text-indigo/70 dark:text-white/70'
+					className={`text-xs mt-1 ${
+						error ? 'text-red-700 dark:text-red-300' : 'text-ink-muted'
 					}`}
 					id={`${name}-helper`}
 				>

@@ -14,7 +14,7 @@ export type ContentProps = {
 export default function Content({ block }: ContentProps) {
 	if (block.type === Block.TWO_COLUMN)
 		return (
-			<div className="grid md:grid-cols-2 gap-2 md:gap-10">
+			<div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-14">
 				<div>
 					{block.content.col1.map((col1Content, i) => (
 						<Content key={i} block={col1Content} />
@@ -29,7 +29,7 @@ export default function Content({ block }: ContentProps) {
 		)
 
 	return (
-		<div className="mb-6 md:mb-12">
+		<div className="mb-8 md:mb-12 last:mb-0">
 			{block.title ? (
 				<ContentTitle center={block.type === Block.IMAGE_BLOCKS || block.type === Block.IMAGE_COMPARE}>
 					{block.title}
@@ -37,15 +37,15 @@ export default function Content({ block }: ContentProps) {
 			) : null}
 			<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700">
 				{block.type === Block.IMAGE_BLOCKS ? (
-					<div className={`flex flex-wrap gap-4 md:gap-10 justify-center`}>
+					<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mt-6">
 						{block.content.map(({ href, image, text, title }, i) => {
 							const ImageComponent = (
-								<div className="aspect-square flex items-center justify-center">
+								<div className="h-24 flex items-center justify-center mb-4">
 									<ThemeImage
 										alt={image.alt || ''}
 										srcLight={image.src.light}
 										srcDark={image.src?.dark}
-										className="w-48 h-auto"
+										className="max-h-20 w-auto max-w-[180px] object-contain"
 										width={image.width}
 										height={image.height}
 									/>
@@ -54,19 +54,24 @@ export default function Content({ block }: ContentProps) {
 
 							return (
 								<ScrollAnimation
-									key={text}
-									classNameInView={`transition-all translate-y-0 duration-700 delay-[${i * 200}ms]`}
+									key={title + text}
+									classNameInView={`transition-all translate-y-0 duration-700 delay-[${Math.min(i, 6) * 100}ms]`}
 								>
-									<div className="flex flex-col items-center w-80">
+									<div className="h-full p-6 rounded-[2px] border border-line bg-surface-card flex flex-col items-center text-center">
 										{href ? (
-											<Link href={href} target="_blank">
+											<Link
+												href={href}
+												target="_blank"
+												rel="noopener noreferrer"
+												className="hover:opacity-85 transition-opacity"
+											>
 												{ImageComponent}
 											</Link>
 										) : (
 											ImageComponent
 										)}
-										<h4 className="text-lg md:text-xl font-medium mb-2">{title}</h4>
-										<Markdown className="text-center" text={text} />
+										<h4 className="text-base md:text-lg font-bold text-ink mb-2">{title}</h4>
+										<Markdown className="text-center text-sm mb-0" text={text} />
 									</div>
 								</ScrollAnimation>
 							)
@@ -84,15 +89,15 @@ export default function Content({ block }: ContentProps) {
 					? block.content.map((c, i) => (
 							<ScrollAnimation
 								key={i}
-								classNameInView={`transition-all translate-y-0 duration-700 delay-[${i * 200}ms]`}
+								classNameInView={`transition-all translate-y-0 duration-700 delay-[${Math.min(i, 6) * 100}ms]`}
 							>
-								<div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 lg:gap-10 mb-12 md:mb-16">
-									<div className="flex flex-col justify-center h-full order-2 md:order-none">
+								<div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 items-center mb-12 md:mb-16 last:mb-0">
+									<div className="md:col-span-5 lg:col-span-4 flex flex-col justify-center order-2 md:order-none">
 										{c.text.map((p) => (
 											<Markdown key={p} text={p} />
 										))}
 									</div>
-									<div className="lg:col-span-2 xl:col-span-3 order-1 md:order-none">
+									<div className="md:col-span-7 lg:col-span-8 order-1 md:order-none rounded-[2px] border border-line bg-surface-card overflow-hidden p-2 md:p-3">
 										<ThemeImage
 											alt={c.image.alt || ''}
 											srcLight={c.image.src.light}
@@ -104,7 +109,7 @@ export default function Content({ block }: ContentProps) {
 									</div>
 								</div>
 							</ScrollAnimation>
-					  ))
+						))
 					: null}
 
 				{block.type === Block.IMAGE_COMPARE ? <ImageComparison block={block} /> : null}

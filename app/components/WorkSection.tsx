@@ -1,29 +1,35 @@
-import projects from '@/data/projects.json'
-import ProjectTile from './ProjectTile'
+import { flagshipProjects, projects } from '@/data/projects'
+import EditorialSection from '@/lib/EditorialSection'
+import Button from '@/lib/Button'
+import FlagshipWorkList from './FlagshipWorkList'
 import ScrollAnimation from './ScrollAnimation'
 
 export default function WorkSection() {
 	return (
-		<section
-			id="featured-projects"
-			className="transition-colors w-full bg-white dark:bg-grey-blue pt-8 pb-12 md:pt-16 md:pb-24 scroll-mt-16"
-		>
+		<EditorialSection id="featured-projects" surface="base" spacing="default">
 			<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700">
-				<div className="container">
-					<h2 className="text-4xl lg:text-5xl font-bold mb-6 md:mb-12">Featured Projects</h2>
-					<div className="grid auto-rows-[240px] md:auto-rows-[320px] lg:auto-rows-[300px] xl:auto-rows-[240px] 2xl:auto-rows-[280px] grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
-						{projects.map(({ backgroundImage, handle, title }, i) => (
-							<ProjectTile
-								key={i}
-								backgroundImage={backgroundImage}
-								handle={handle}
-								index={i}
-								title={title}
-							/>
-						))}
-					</div>
+				<div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-14">
+					<h2 className="type-display-lg text-ink">
+						<span className="font-bold">Featured</span>{' '}
+						<span className="font-light text-ink-muted">Work</span>
+					</h2>
+					<p className="text-sm md:text-base text-ink-muted max-w-md">
+						Four core engagements spanning AI product craft, enterprise design systems, e-commerce
+						rebranding, and high-traffic public infrastructure.
+					</p>
+				</div>
+
+				<FlagshipWorkList projects={flagshipProjects} />
+
+				<div className="mt-12 md:mt-16 pt-8 border-t border-line flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+					<p className="text-sm text-ink-muted">
+						Looking for the full archive? Explore all {projects.length} flagship and secondary projects.
+					</p>
+					<Button href="/projects" size="large" variant="outline">
+						View All Projects ({projects.length})
+					</Button>
 				</div>
 			</ScrollAnimation>
-		</section>
+		</EditorialSection>
 	)
 }

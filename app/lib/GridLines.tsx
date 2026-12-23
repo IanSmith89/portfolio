@@ -1,5 +1,5 @@
 export default function GridLines({ className = '' }) {
-	const lineClassName = 'fill-none stroke-indigo dark:stroke-teal stroke-[0.25]'
+	const lineClassName = 'fill-none stroke-ink/25 stroke-[0.25]'
 	return (
 		<svg className={className} fill="none" viewBox="0 0 780 780" xmlns="http://www.w3.org/2000/svg">
 			<line className={lineClassName} x1="175.5" x2="175.5" y2="390" />

@@ -116,17 +116,35 @@ export type ProjectWebsite = {
 	text: string
 }
 
+export type ProjectTier = 'flagship' | 'secondary'
+
+export type ProjectStatus = 'published' | 'coming-soon' | 'nda'
+
+export type ProjectChapter = {
+	id: string
+	title: string
+	summary: string
+}
+
+export type ProjectCoverImage = {
+	alt?: string
+	src: string
+	width: number
+	height: number
+}
+
 export type Project = {
-	backgroundImage: string
-	coverImage: {
-		alt?: string
-		src: string
-		width: number
-		height: number
-	}
+	backgroundImage?: string
+	chapters?: ProjectChapter[]
+	company: string
+	coverImage?: ProjectCoverImage
 	description: string
 	handle: string
+	role: string
 	sections: (ContainerSectionData | HeaderSection)[]
+	status: ProjectStatus
+	tags: string[]
+	tier: ProjectTier
 	title: {
 		long: {
 			text: string
@@ -138,4 +156,5 @@ export type Project = {
 		}
 	}
 	website?: ProjectWebsite
+	year: string
 }

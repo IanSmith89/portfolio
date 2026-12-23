@@ -4,6 +4,11 @@ import Blob from '@/lib/Blob'
 import Flash from '@/lib/Flash'
 import LinedBlob from '@/lib/LinedBlob'
 import Circle from '@/lib/Circle'
+import TiltImage from '@/lib/TiltImage'
+import ThemeImage from '@/lib/ThemeImage'
+import Button from '@/lib/Button'
+import DownArrowIcon from '@/lib/DownArrowIcon'
+
 import macbookLight from '@public/macbook_light.png'
 import macbookDark from '@public/macbook_dark.png'
 import housePlantTall from '@public/house-plant-tall.svg'
@@ -21,17 +26,51 @@ import keyboard from '@public/keyboard.png'
 import stickman from '@public/stickman.png'
 import spatula from '@public/spatula.png'
 import me from '@public/me.png'
-import TiltImage from '@/lib/TiltImage'
-import Button from '@/lib/Button'
-import DownArrowIcon from '@/lib/DownArrowIcon'
-import ThemeImage from '@/lib/ThemeImage'
 
 export default function LandingSection() {
 	return (
-		<section className="transition-colors w-full bg-teal dark:bg-indigo">
-			<div className="container flex flex-col md:flex-row gap-4 lg:gap-8 pt-4">
-				<div className="relative w-full md:w-2/3 h-full">
-					<div className="w-full aspect-square">
+		<section className="relative w-full min-h-[calc(100svh-4rem)] md:min-h-[calc(100svh-72px)] bg-surface border-b border-line transition-colors overflow-hidden flex flex-col">
+			<div className="relative flex-1 w-full flex flex-col justify-between md:block">
+				{/* Oversized hero text positioned high on the left over the collage */}
+				<div className="relative md:absolute md:inset-0 z-20 pointer-events-none flex items-start">
+					<div className="container pt-8 pb-8 md:pt-12 lg:pt-12 md:pb-12">
+						<div className="pointer-events-auto max-w-full md:max-w-[82%] lg:max-w-[68%] flex flex-col gap-7 md:gap-8">
+							<h1 className="text-[clamp(2.65rem,min(7.8vw,13.2vh),8.25rem)] lg:text-[clamp(3.25rem,min(7.6vw,10.2vh),7.75rem)] leading-[1.02] tracking-[-0.035em] text-ink drop-shadow-[0_2px_20px_var(--surface-base)]">
+								<span className="md:block">
+									<span className="lg:block font-bold">Ian J. Smith</span>{' '}
+									<span className="lg:block font-light text-ink/75">is a</span>
+								</span>{' '}
+								<span className="md:block font-bold">
+									<span className="lg:block">human-</span>
+									<span className="lg:block">centered</span>
+								</span>{' '}
+								<span className="md:block font-bold">engineer</span>{' '}
+								<span className="md:block font-light text-ink/75">in Denver.</span>
+							</h1>
+							<div className="hidden md:flex flex-wrap items-center gap-3">
+								<Button
+									href="#overview"
+									size="large"
+									EndIcon={
+										<DownArrowIcon className="w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
+									}
+								>
+									Explore More
+								</Button>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				{/* Soft directional readability veil behind left overlay text on md+ */}
+				<div
+					aria-hidden="true"
+					className="hidden md:block pointer-events-none absolute inset-y-0 left-0 w-[68%] bg-gradient-to-r from-surface via-surface/80 to-transparent z-10"
+				/>
+
+				{/* Oversized collage anchored flush to the lower-right corner on md+ */}
+				<div className="md:absolute md:bottom-0 md:right-0 w-full max-w-[560px] mx-auto px-4 md:p-0 md:max-w-none md:w-[min(86vh,64vw)] xl:w-[min(90vh,58vw)]">
+					<div className="relative w-full aspect-square">
 						<GridLines className="absolute top-[11%] left-[11%] w-[78%]" />
 						<TiltImage
 							className="absolute top-[15.5%] left-[19%] w-[21.12%]"
@@ -157,21 +196,6 @@ export default function LandingSection() {
 								src: housePlantShort,
 							}}
 						/>
-					</div>
-				</div>
-				<div className="w-full md:w-4/12 flex flex-col gap-8 lg:gap-12 justify-center pb-12">
-					<h1 className="transition-colors font-bold text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl text-indigo dark:text-white">
-						<span className="block font-normal text-lg md:text-xl xl:text-2xl 2xl:text-3xl mb-4 xl:mb-6 text-indigo/75 dark:text-indigo-100/80">
-							Hi I&apos;m Ian,
-						</span>
-						I like to create{' '}
-						<span className="font-light text-indigo/75 dark:text-indigo-100/80">interactive</span> things{' '}
-						<span className="font-light text-indigo/75 dark:text-indigo-100/80">on the web</span>.
-					</h1>
-					<div className="flex gap-2 flex-wrap">
-						<Button href="#featured-projects" size="large" EndIcon={<DownArrowIcon />}>
-							View My Work
-						</Button>
 					</div>
 				</div>
 			</div>

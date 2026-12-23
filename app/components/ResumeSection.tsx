@@ -1,111 +1,57 @@
+import EditorialSection from '@/lib/EditorialSection'
 import Link from '@/lib/Link'
 import ThemeImage from '@/lib/ThemeImage'
-import tpcLight from '@public/tpc_light.png'
-import tpcDark from '@public/tpc_dark.png'
-import starbucksLight from '@public/starbucks_light.png'
-import starbucksDark from '@public/starbucks_dark.png'
-import microsoftLight from '@public/microsoft_light.png'
-import microsoftDark from '@public/microsoft_dark.png'
-import boeingLight from '@public/boeing_light.png'
-import boeingDark from '@public/boeing_dark.png'
-import highSeasLight from '@public/high-seas_light.png'
-import highSeasDark from '@public/high-seas_dark.png'
 import Button from '@/lib/Button'
+import ForwardArrowIcon from '@/lib/ForwardArrowIcon'
 import ScrollAnimation from './ScrollAnimation'
-
-const links = [
-	{
-		href: 'https://www.theproscloset.com',
-		image: {
-			alt: 'TPC logo',
-			src: {
-				light: tpcLight,
-				dark: tpcDark,
-			},
-		},
-	},
-	{
-		href: 'https://www.starbucks.com',
-		image: {
-			alt: 'Starbucks logo',
-			src: {
-				light: starbucksLight,
-				dark: starbucksDark,
-			},
-		},
-	},
-	{
-		href: 'https://www.microsoft.com',
-		image: {
-			alt: 'Microsoft logo',
-			src: {
-				light: microsoftLight,
-				dark: microsoftDark,
-			},
-		},
-	},
-	{
-		href: 'https://www.boeing.com',
-		image: {
-			alt: 'Boeing logo',
-			src: {
-				light: boeingLight,
-				dark: boeingDark,
-			},
-		},
-	},
-	{
-		href: 'https://highseas.com',
-		image: {
-			alt: 'High Seas Logo',
-			src: {
-				light: highSeasLight,
-				dark: highSeasDark,
-			},
-		},
-	},
-]
+import { COMPANY_LOGOS } from '@/data/career'
 
 export default function ResumeSection() {
 	return (
-		<section
-			id="resume"
-			className="transition-colors w-full h-auto bg-white dark:bg-grey-blue py-16 md:py-32 scroll-mt-16"
-		>
+		<EditorialSection id="resume" surface="alt" spacing="default" bordered={false}>
 			<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700">
-				<div className="container w-full h-full flex flex-col gap-16 items-center justify-center">
-					<h2 className="text-xl md:text-2xl font-medium text-center mx-auto max-w-lg">
-						I&apos;m grateful to have worked alongside amazing people at industry-leading, world-changing
-						companies:
+				<div className="flex flex-col gap-12 md:gap-16 items-center text-center">
+					<h2 className="text-2xl md:text-3xl font-medium text-ink max-w-2xl leading-snug">
+						I&apos;m grateful to have worked alongside amazing people at industry-leading companies that
+						have changed the world:
 					</h2>
-					<div className="flex items-center justify-center flex-wrap gap-8 md:gap-12">
-						{links.map((link, i) => (
+
+					<div className="w-full max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 lg:gap-x-16 gap-y-10 md:gap-y-12 items-center">
+						{COMPANY_LOGOS.map((logo, i) => (
 							<ScrollAnimation
-								key={link.href}
+								key={logo.href}
 								classNameInView={`transition-all translate-y-0 duration-700 delay-[${i * 100}ms]`}
 							>
-								<Link className="block" href={link.href} target="_blank">
+								<Link
+									className="flex items-center justify-center h-14 px-4 opacity-85 hover:opacity-100 transition-opacity"
+									href={logo.href}
+									target="_blank"
+									rel="noopener noreferrer"
+								>
 									<ThemeImage
-										alt={link.image.alt}
-										srcLight={link.image.src.light}
-										srcDark={link.image.src.dark}
-										className="w-48 h-auto"
+										alt={`${logo.name} logo`}
+										srcLight={logo.light}
+										srcDark={logo.dark}
+										className="max-h-10 md:max-h-11 w-auto max-w-[210px] object-contain"
 									/>
 								</Link>
 							</ScrollAnimation>
 						))}
 					</div>
+
 					<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700 delay-[500ms]">
 						<Button
-							href="https://drive.google.com/file/d/1LKmlhusey6vC3NRcg_3iTnJ5NARl46lv/view"
+							href="/resume"
 							size="large"
-							target="_blank"
+							EndIcon={
+								<ForwardArrowIcon className="transition-transform duration-200 group-hover:translate-x-1" />
+							}
 						>
-							View My Résumé
+							View My Resume
 						</Button>
 					</ScrollAnimation>
 				</div>
 			</ScrollAnimation>
-		</section>
+		</EditorialSection>
 	)
 }

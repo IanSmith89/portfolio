@@ -52,16 +52,16 @@ export default function ContactForm() {
 
 	if (isSending)
 		return (
-			<div className="w-1/2 mx-auto h-full flex items-center justify-center bg-white/30 dark:bg-white/20 rounded-lg">
+			<div className="w-full py-12 flex items-center justify-center bg-surface-alt border border-line rounded-[2px]">
 				<Loading message="Message sending" />
 			</div>
 		)
 
 	if (isResponseOk)
 		return (
-			<div className="w-3/4 mx-auto p-8 flex flex-col gap-4 items-center justify-center bg-white/30 dark:bg-white/20 rounded-lg">
-				<h4 className="font-bold text-xl">Message Sent!</h4>
-				<p className="text-sm text-center">
+			<div className="w-full p-8 flex flex-col gap-4 items-center justify-center bg-surface-alt border border-line rounded-[2px]">
+				<h4 className="font-bold text-xl text-ink">Message Sent!</h4>
+				<p className="text-sm text-ink-muted text-center">
 					Thank you for reaching out. I&apos;ll get back to you as soon as I can.
 				</p>
 			</div>
@@ -97,7 +97,7 @@ export default function ContactForm() {
 				}}
 			/>
 
-			<Button className="mt-4" type="submit">
+			<Button className="mt-2" type="submit">
 				Send Message
 			</Button>
 		</form>

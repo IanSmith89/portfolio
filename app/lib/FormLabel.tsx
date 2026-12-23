@@ -3,7 +3,7 @@ export default function FormLabel({
 	...rest
 }: React.DetailedHTMLProps<React.LabelHTMLAttributes<HTMLLabelElement>, HTMLLabelElement>) {
 	return (
-		<label className="block text-xs font-medium pb-1 dark:text-white" {...rest}>
+		<label className="block text-xs font-medium pb-1.5 text-ink-muted" {...rest}>
 			{children}
 		</label>
 	)
