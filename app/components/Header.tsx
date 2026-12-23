@@ -187,38 +187,47 @@ export default function Header() {
 								const active = isRouteActive(href)
 
 								return (
-									<Link
+									<div
 										key={title}
-										aria-current={active ? 'page' : undefined}
-										tabIndex={isMenuOpen ? 0 : -1}
-										className={`relative group flex items-baseline gap-5 md:gap-8 py-3 md:py-4 border-y border-line -mt-px first-of-type:mt-0 hover:z-10 focus-visible:z-10 hover:border-accent focus-visible:border-accent transition-colors ${
-											active ? 'text-accent' : 'text-ink hover:text-accent'
+										style={{ transitionDelay: isMenuOpen ? `${i * 100}ms` : '0ms' }}
+										className={`relative -mt-px first-of-type:mt-0 hover:z-10 focus-within:z-10 transition-[transform,opacity] duration-700 ease-out motion-reduce:transition-none ${
+											isMenuOpen
+												? 'translate-x-0 opacity-100'
+												: '-translate-x-8 opacity-0 motion-reduce:translate-x-0'
 										}`}
-										href={href}
-										target={external ? '_blank' : undefined}
-										rel={external ? 'noopener noreferrer' : undefined}
-										onClick={closeMenu}
 									>
-										<MenuHoverCollage index={i} />
-										<span className="relative type-eyebrow text-ink-muted w-6 shrink-0">
-											{String(i + 1).padStart(2, '0')}
-										</span>
-										<span
-											className={`relative type-display-lg tracking-tight leading-none ${
-												active ? 'font-bold' : 'font-light'
+										<Link
+											aria-current={active ? 'page' : undefined}
+											tabIndex={isMenuOpen ? 0 : -1}
+											className={`relative group flex items-baseline gap-5 md:gap-8 py-3 md:py-4 border-y border-line hover:border-accent focus-visible:border-accent transition-colors ${
+												active ? 'text-accent' : 'text-ink hover:text-accent'
 											}`}
+											href={href}
+											target={external ? '_blank' : undefined}
+											rel={external ? 'noopener noreferrer' : undefined}
+											onClick={closeMenu}
 										>
-											{title}
-										</span>
-										{external ? (
-											<span
-												aria-hidden="true"
-												className="relative text-xl md:text-2xl text-ink-muted group-hover:text-accent ml-auto transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-											>
-												↗
+											<MenuHoverCollage index={i} />
+											<span className="relative type-eyebrow text-ink-muted w-6 shrink-0">
+												{String(i + 1).padStart(2, '0')}
 											</span>
-										) : null}
-									</Link>
+											<span
+												className={`relative type-display-lg tracking-tight leading-none ${
+													active ? 'font-bold' : 'font-light'
+												}`}
+											>
+												{title}
+											</span>
+											{external ? (
+												<span
+													aria-hidden="true"
+													className="relative text-xl md:text-2xl text-ink-muted group-hover:text-accent ml-auto transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+												>
+													↗
+												</span>
+											) : null}
+										</Link>
+									</div>
 								)
 							})}
 						</nav>
