@@ -15,8 +15,8 @@ export default function Footer() {
 					<div className="lg:col-span-6 flex flex-col gap-6">
 						<div className="space-y-4">
 							<h2 className="type-display-lg text-ink">
-								<span className="font-bold">Let&apos;s</span>{' '}
-								<span className="font-light text-ink-muted">Connect</span>
+								<span className="font-light text-ink-muted">Let&apos;s</span>{' '}
+								<span className="font-bold">Connect</span>
 							</h2>
 							<p className="type-lead text-ink-muted max-w-xl">
 								Reach out about staff engineering and leadership roles, design systems consulting,
@@ -24,27 +24,16 @@ export default function Footer() {
 							</p>
 						</div>
 
-						<div className="flex flex-col pt-2">
+						<div className="flex flex-col items-start gap-3 pt-2 text-xs type-eyebrow text-ink-muted">
 							{SOCIAL_LINKS.map((link) => (
 								<Link
 									key={link.label}
 									href={link.href}
 									target="_blank"
 									rel="noopener noreferrer"
-									className="relative group flex items-baseline justify-between gap-4 py-3 md:py-3.5 border-y border-line -mt-px first:mt-0 hover:z-10 focus-visible:z-10 hover:border-accent focus-visible:border-accent transition-colors"
+									className="hover:text-accent transition-colors"
 								>
-									<span className="text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-ink-muted group-hover:text-ink group-focus-visible:text-ink transition-colors">
-										{link.label}
-									</span>
-									<span className="inline-flex items-center gap-2 text-sm text-ink-muted group-hover:text-accent transition-colors">
-										<span className="hidden sm:inline">{link.display}</span>
-										<span
-											aria-hidden="true"
-											className="text-lg leading-none transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-										>
-											↗
-										</span>
-									</span>
+									{link.label} ↗
 								</Link>
 							))}
 						</div>
