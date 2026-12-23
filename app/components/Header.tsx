@@ -179,10 +179,9 @@ export default function Header() {
 					isMenuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
 				}`}
 			>
-				<div className="relative w-full h-full bg-surface flex flex-col justify-between pt-24 md:pt-28 pb-8 overflow-y-auto overscroll-none">
-					<div className="relative container my-auto py-4">
-						<nav aria-label="Primary navigation" className="flex flex-col max-w-4xl">
-							<p className="type-eyebrow text-ink-muted mb-4">Navigation</p>
+				<div className="relative w-full h-dvh bg-surface overflow-y-auto overscroll-none">
+					<div className="min-h-dvh container flex items-center py-24">
+						<nav aria-label="Primary navigation" className="flex flex-col gap-2 md:gap-3">
 							{NAV_ROUTES.map(({ href, title, external }, i) => {
 								const active = isRouteActive(href)
 
@@ -190,14 +189,12 @@ export default function Header() {
 									<div
 										key={title}
 										style={isMenuOpen ? { animationDelay: `${45 + i * 50}ms` } : undefined}
-										className={`relative -mt-px first-of-type:mt-0 hover:z-10 focus-within:z-10 ${
-											isMenuOpen ? 'menu-link-enter' : ''
-										}`}
+										className={`relative ${isMenuOpen ? 'menu-link-enter' : ''}`}
 									>
 										<Link
 											aria-current={active ? 'page' : undefined}
 											tabIndex={isMenuOpen ? 0 : -1}
-											className={`relative group flex items-baseline gap-5 md:gap-8 py-3 md:py-4 border-y border-line hover:border-accent focus-visible:border-accent transition-colors ${
+											className={`relative group inline-flex items-baseline gap-4 py-1.5 md:py-2 transition-colors ${
 												active ? 'text-accent' : 'text-ink hover:text-accent'
 											}`}
 											href={href}
@@ -206,9 +203,6 @@ export default function Header() {
 											onClick={closeMenu}
 										>
 											<MenuHoverCollage index={i} />
-											<span className="relative type-eyebrow text-ink-muted w-6 shrink-0">
-												{String(i + 1).padStart(2, '0')}
-											</span>
 											<span
 												className={`relative type-display-lg tracking-tight leading-none ${
 													active ? 'font-bold' : 'font-light'
@@ -219,7 +213,7 @@ export default function Header() {
 											{external ? (
 												<span
 													aria-hidden="true"
-													className="relative text-xl md:text-2xl text-ink-muted group-hover:text-accent ml-auto transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+													className="relative text-xl md:text-2xl text-ink-muted group-hover:text-accent transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
 												>
 													↗
 												</span>
@@ -231,21 +225,26 @@ export default function Header() {
 						</nav>
 					</div>
 
-					<div className="relative container pt-6 border-t border-line flex flex-wrap items-center justify-between gap-4">
-						<p className="type-eyebrow text-ink-muted">Staff Software Engineer</p>
-						<div className="flex items-center gap-6 text-xs type-eyebrow text-ink-muted">
-							{SOCIAL_LINKS.map((link) => (
-								<Link
-									key={link.label}
-									tabIndex={isMenuOpen ? 0 : -1}
-									href={link.href}
-									target="_blank"
-									rel="noopener noreferrer"
-									className="hover:text-accent transition-colors"
-								>
-									{link.label} ↗
-								</Link>
-							))}
+					<div className="pointer-events-none fixed bottom-0 inset-x-0 pb-8">
+						<div className="container flex justify-end">
+							<div
+								className={`flex items-center gap-6 text-xs type-eyebrow text-ink-muted ${
+									isMenuOpen ? 'pointer-events-auto' : 'pointer-events-none'
+								}`}
+							>
+								{SOCIAL_LINKS.map((link) => (
+									<Link
+										key={link.label}
+										tabIndex={isMenuOpen ? 0 : -1}
+										href={link.href}
+										target="_blank"
+										rel="noopener noreferrer"
+										className="hover:text-accent transition-colors"
+									>
+										{link.label} ↗
+									</Link>
+								))}
+							</div>
 						</div>
 					</div>
 				</div>
