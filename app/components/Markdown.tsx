@@ -6,15 +6,15 @@ export type MarkdownProps = {
 	text: string
 }
 
-export default function Markdown({ className, text }: MarkdownProps) {
+export default function Markdown({ className = '', text }: MarkdownProps) {
 	return (
 		<ReactMarkdown
 			components={{
-				a({ children, href, node, ref, target, ...rest }) {
+				a({ children, href, target, ...rest }) {
 					return (
 						<Link
 							{...rest}
-							className={`font-normal text-indigo/90 dark:text-indigo-100 hover:text-indigo dark:hover:text-white ${className}`}
+							className={`font-normal text-ink underline underline-offset-4 decoration-line-strong hover:text-accent hover:decoration-accent transition-colors ${className}`}
 							href={href || ''}
 							target={href?.startsWith('http') ? '_blank' : target}
 						>
@@ -22,19 +22,16 @@ export default function Markdown({ className, text }: MarkdownProps) {
 						</Link>
 					)
 				},
-				p({ children, node, ...rest }) {
+				p({ children, ...rest }) {
 					return (
-						<p
-							{...rest}
-							className={`prose font-normal text-indigo/90 dark:text-indigo-100 mb-3 ${className}`}
-						>
+						<p {...rest} className={`prose font-normal text-ink/85 mb-4 leading-relaxed ${className}`}>
 							{children}
 						</p>
 					)
 				},
-				strong({ children, node, ...rest }) {
+				strong({ children, ...rest }) {
 					return (
-						<strong {...rest} className={`prose text-indigo dark:text-white ${className}`}>
+						<strong {...rest} className={`prose font-semibold text-ink ${className}`}>
 							{children}
 						</strong>
 					)

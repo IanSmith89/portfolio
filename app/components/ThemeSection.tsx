@@ -6,7 +6,11 @@ export type ThemeSectionProps = {
 
 export default function ThemeSection({ background, center = false, children }: ThemeSectionProps) {
 	return (
-		<section className={`py-8 md:pt-12 lg:pt-16 ${background === 'light' ? 'bg-white dark:bg-grey-blue/50' : ''}`}>
+		<section
+			className={`py-12 md:py-16 lg:py-20 border-b border-line transition-colors ${
+				background === 'light' ? 'bg-surface' : 'bg-surface-alt'
+			}`}
+		>
 			<div className={`container ${center ? 'flex flex-col items-center' : ''}`}>{children}</div>
 		</section>
 	)

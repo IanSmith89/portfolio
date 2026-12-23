@@ -4,9 +4,9 @@ export type ContentTitleProps = {
 }
 
 export default function ContentTitle({ children, center = false }: ContentTitleProps) {
-	let classes = 'font-medium text-2xl md:text-3xl mb-4'
-
-	if (center) classes += ' text-center'
-
-	return <h3 className={classes}>{children}</h3>
+	return (
+		<h3 className={`font-bold tracking-tight text-2xl md:text-3xl text-ink mb-4 ${center ? 'text-center' : ''}`}>
+			{children}
+		</h3>
+	)
 }

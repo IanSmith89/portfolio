@@ -59,34 +59,35 @@ export default function ImageComparison({ block }: { block: ImageCompareBlock })
 				/>
 				<div className="w-full h-full sticky top-0 overflow-x-hidden">
 					<div
-						className="absolute w-px bg-indigo/25 h-full"
+						className="absolute w-px bg-accent h-full"
 						style={{
 							left: `${rangeValue}%`,
 						}}
 					/>
 					<Button
-						className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 shadow-md"
+						size="small"
+						className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 shadow-md px-2.5"
 						style={{
 							left: `${rangeValue}%`,
 						}}
 					>
-						<BackArrowIcon className="w-6" />
-						<ForwardArrowIcon className="w-6" />
+						<BackArrowIcon />
+						<ForwardArrowIcon />
 					</Button>
 					<input
 						className="absolute top-1/2 -translate-y-1/2 w-full bg-transparent cursor-grab appearance-none pointer-events-none focus:outline-none
 
                                 [&::-webkit-slider-thumb]:pointer-events-auto
-                                [&::-webkit-slider-thumb]:w-[98px]
-                                [&::-webkit-slider-thumb]:h-[54px]
+                                [&::-webkit-slider-thumb]:w-[84px]
+                                [&::-webkit-slider-thumb]:h-[40px]
                                 [&::-webkit-slider-thumb]:appearance-none
-                                [&::-webkit-slider-thumb]:rounded-full
+                                [&::-webkit-slider-thumb]:rounded-[2px]
                                 
                                 [&::-moz-range-thumb]:pointer-events-auto
-                                [&::-moz-range-thumb]:w-[98px]
-                                [&::-moz-range-thumb]:h-[54px]
+                                [&::-moz-range-thumb]:w-[84px]
+                                [&::-moz-range-thumb]:h-[40px]
                                 [&::-moz-range-thumb]:appearance-none
-                                [&::-moz-range-thumb]:rounded-full
+                                [&::-moz-range-thumb]:rounded-[2px]
                                 "
 						type="range"
 						min="0"

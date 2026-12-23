@@ -1,19 +1,18 @@
-export default function DownArrowIcon({ className = '', width = 24 }) {
+export default function DownArrowIcon({ className = '', width = 16 }) {
 	return (
 		<svg
-			className={`flex-shrink-0 w-4 h-4 rotate-90 ${className}`}
+			aria-hidden="true"
+			className={`shrink-0 w-3.5 h-3.5 ${className}`}
 			xmlns="http://www.w3.org/2000/svg"
 			width={width}
 			height={width}
-			viewBox="0 0 24 24"
+			viewBox="0 0 16 16"
 			fill="none"
 			stroke="currentColor"
-			strokeWidth="2"
-			strokeLinecap="round"
-			strokeLinejoin="round"
+			strokeWidth="1.5"
+			strokeLinecap="square"
 		>
-			<path d="M5 12h14" />
-			<path d="m12 5 7 7-7 7" />
+			<path d="M8 2.5v10.5M3.5 8.5 8 13l4.5-4.5" />
 		</svg>
 	)
 }

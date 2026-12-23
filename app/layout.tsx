@@ -11,7 +11,7 @@ export const metadata = METADATA
 export default function RootLayout({ children }: { children: React.ReactNode }) {
 	return (
 		<html className="scroll-smooth" lang="en" suppressHydrationWarning>
-			<body className="transition-colors text-indigo dark:text-white">
+			<body className="transition-colors bg-surface text-ink antialiased">
 				<Providers>
 					<Header />
 					<main>{children}</main>
