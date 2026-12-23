@@ -82,8 +82,8 @@ export default function Footer() {
 						</nav>
 
 						<small className="text-xs font-sans text-ink-muted max-w-md text-center md:text-right leading-relaxed">
-							&copy; <CurrentYear />Ian J. Smith, All Rights Reserved. Designed and built by Ian J. Smith,
-							with art direction inspired by{' '}
+							&copy; <CurrentYear />Ian J. Smith, All Rights Reserved. Designed and built by me, inspired
+							by{' '}
 							<Link
 								className="text-ink underline underline-offset-4 decoration-line-strong hover:text-accent hover:decoration-accent transition-colors"
 								href="https://www.madeinspace.la/"
