@@ -24,16 +24,18 @@ export default function Footer() {
 							</p>
 						</div>
 
-						<div className="flex flex-col items-start gap-3 pt-2 text-xs type-eyebrow text-ink-muted">
+						<div className="flex flex-col items-start gap-3 pt-2">
 							{SOCIAL_LINKS.map((link) => (
 								<Link
 									key={link.label}
 									href={link.href}
+									variant="text"
+									arrow="external"
 									target="_blank"
 									rel="noopener noreferrer"
-									className="hover:text-accent transition-colors"
+									className="type-eyebrow text-xs"
 								>
-									{link.label} ↗
+									{link.label}
 								</Link>
 							))}
 						</div>
@@ -61,7 +63,8 @@ export default function Footer() {
 								<Link
 									key={title}
 									href={href}
-									variant="subtle"
+									variant="text"
+									className="text-sm"
 									target={external ? '_blank' : undefined}
 									rel={external ? 'noopener noreferrer' : undefined}
 								>

@@ -228,7 +228,7 @@ export default function Header() {
 					<div className="pointer-events-none fixed bottom-0 inset-x-0 pb-8">
 						<div className="container flex justify-end">
 							<div
-								className={`flex items-center gap-6 text-xs type-eyebrow text-ink-muted ${
+								className={`flex items-center gap-6 ${
 									isMenuOpen ? 'pointer-events-auto' : 'pointer-events-none'
 								}`}
 							>
@@ -237,11 +237,13 @@ export default function Header() {
 										key={link.label}
 										tabIndex={isMenuOpen ? 0 : -1}
 										href={link.href}
+										variant="text"
+										arrow="external"
 										target="_blank"
 										rel="noopener noreferrer"
-										className="hover:text-accent transition-colors"
+										className="type-eyebrow text-xs"
 									>
-										{link.label} ↗
+										{link.label}
 									</Link>
 								))}
 							</div>
