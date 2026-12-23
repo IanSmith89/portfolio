@@ -2,10 +2,9 @@ import EditorialSection from '@/lib/EditorialSection'
 import Link from '@/lib/Link'
 import ThemeImage from '@/lib/ThemeImage'
 import Button from '@/lib/Button'
-import ExternalArrowIcon from '@/lib/ExternalArrowIcon'
+import ForwardArrowIcon from '@/lib/ForwardArrowIcon'
 import ScrollAnimation from './ScrollAnimation'
 import { COMPANY_LOGOS } from '@/data/career'
-import { RESUME_GDRIVE_URL } from '@/utils/constants'
 
 export default function ResumeSection() {
 	return (
@@ -13,8 +12,8 @@ export default function ResumeSection() {
 			<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700">
 				<div className="flex flex-col gap-12 md:gap-16 items-center text-center">
 					<h2 className="text-2xl md:text-3xl font-medium text-ink max-w-2xl leading-snug">
-						I&apos;m grateful to have worked alongside amazing people at industry-leading, world-changing
-						companies:
+						I&apos;m grateful to have worked alongside amazing people at industry-leading companies that
+						have changed the world:
 					</h2>
 
 					<div className="w-full max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 lg:gap-x-16 gap-y-10 md:gap-y-12 items-center">
@@ -41,22 +40,15 @@ export default function ResumeSection() {
 					</div>
 
 					<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700 delay-[500ms]">
-						<div className="flex flex-wrap items-center justify-center gap-3">
-							<Button href="/resume" size="large">
-								View My Resume
-							</Button>
-							<Button
-								href={RESUME_GDRIVE_URL}
-								size="large"
-								target="_blank"
-								variant="outline"
-								EndIcon={
-									<ExternalArrowIcon className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-								}
-							>
-								Download
-							</Button>
-						</div>
+						<Button
+							href="/resume"
+							size="large"
+							EndIcon={
+								<ForwardArrowIcon className="transition-transform duration-200 group-hover:translate-x-1" />
+							}
+						>
+							View My Resume
+						</Button>
 					</ScrollAnimation>
 				</div>
 			</ScrollAnimation>
