@@ -22,21 +22,21 @@ function MenuHoverCollage({ index }: { index: number }) {
 
 	if (variant === 0)
 		return (
-			<Blob className="pointer-events-none transition-opacity duration-300 opacity-0 group-hover:opacity-45 h-16 md:h-20 w-auto absolute -left-3 top-1/2 -translate-y-1/2" />
+			<Blob className="pointer-events-none transition-opacity duration-300 opacity-0 group-hover:opacity-45 h-20 md:h-28 w-auto absolute -left-3 top-1/2 -translate-y-1/2" />
 		)
 	if (variant === 1)
 		return (
 			<Circle
-				className="pointer-events-none transition-opacity duration-300 opacity-0 group-hover:opacity-45 h-14 md:h-16 w-auto absolute -left-2 top-1/2 -translate-y-1/2"
+				className="pointer-events-none transition-opacity duration-300 opacity-0 group-hover:opacity-45 h-16 md:h-24 w-auto absolute -left-2 top-1/2 -translate-y-1/2"
 				circleClassName="fill-red/70 dark:fill-red/50 mix-blend-hard-light"
 			/>
 		)
 	if (variant === 2)
 		return (
-			<SolidBlob className="pointer-events-none transition-opacity duration-300 opacity-0 group-hover:opacity-50 h-14 md:h-16 w-auto absolute -left-2 top-1/2 -translate-y-1/2" />
+			<SolidBlob className="pointer-events-none transition-opacity duration-300 opacity-0 group-hover:opacity-50 h-16 md:h-24 w-auto absolute -left-2 top-1/2 -translate-y-1/2" />
 		)
 	return (
-		<Flash className="pointer-events-none transition-opacity duration-300 opacity-0 group-hover:opacity-45 h-16 md:h-20 w-auto absolute -left-3 top-1/2 -translate-y-1/2" />
+		<Flash className="pointer-events-none transition-opacity duration-300 opacity-0 group-hover:opacity-45 h-20 md:h-28 w-auto absolute -left-3 top-1/2 -translate-y-1/2" />
 	)
 }
 
@@ -204,7 +204,7 @@ export default function Header() {
 										>
 											<MenuHoverCollage index={i} />
 											<span
-												className={`relative type-display-lg tracking-tight leading-none ${
+												className={`relative text-[clamp(3.25rem,min(9vw,10.5vh),7.5rem)] leading-[1.02] tracking-[-0.03em] ${
 													active ? 'font-bold' : 'font-light'
 												}`}
 											>
