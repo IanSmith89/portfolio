@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react'
 import { throttle } from '@/utils/helpers'
 import Link from '@/lib/Link'
 import EyeJayEsLogo from '@/lib/EyeJayEsLogo'
+import HamburgerIcon from '@/lib/HamburgerIcon'
 import { NAV_ROUTES, SOCIAL_LINKS } from '@/utils/constants'
 import Blob from '@/lib/Blob'
 import Circle from '@/lib/Circle'
@@ -118,52 +119,10 @@ export default function Header() {
 							aria-controls="site-navigation-overlay"
 							aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
 							type="button"
-							className="transition-colors flex flex-col justify-center items-center gap-0.5 w-11 py-1.5 rounded-[2px] text-ink hover:text-accent focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent cursor-pointer"
+							className="transition-colors flex flex-col justify-center items-center gap-0.5 w-11 py-1.5 text-ink hover:text-accent focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent cursor-pointer"
 							onClick={toggleMenu}
 						>
-							<svg
-								className="w-6 h-5"
-								xmlns="http://www.w3.org/2000/svg"
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								stroke="currentColor"
-								strokeLinecap="round"
-								strokeLinejoin="round"
-							>
-								<line
-									className={`stroke-2 transition-transform origin-center ${
-										isMenuOpen ? 'transform -rotate-45' : ''
-									}`}
-									x1="2"
-									y1="12"
-									x2="22"
-									y2="12"
-								/>
-								<line
-									className={`stroke-2 transition-transform origin-bottom ${
-										isMenuOpen
-											? '[transform:translate3d(-4px,-6px,0)rotate(45deg)]'
-											: '[transform:translate3d(0,0,0)rotate(0)]'
-									}`}
-									x1="8.4"
-									y1="18"
-									x2="22"
-									y2="18"
-								/>
-								<line
-									className={`stroke-2 transition-transform origin-top ${
-										isMenuOpen
-											? '[transform:translate3d(3px,8px,0)rotate(45deg)]'
-											: '[transform:translate3d(0,0,0)rotate(0)]'
-									}`}
-									x1="2"
-									y1="6"
-									x2="15.6"
-									y2="6"
-								/>
-							</svg>
+							<HamburgerIcon isOpen={isMenuOpen} className="w-7 h-6" />
 							<span className="block w-full text-center text-[9px] font-medium tracking-[0.18em] leading-none uppercase">
 								{isMenuOpen ? 'CLOSE' : 'MENU'}
 							</span>
@@ -205,7 +164,7 @@ export default function Header() {
 											<MenuHoverCollage index={i} />
 											<span
 												className={`relative text-[clamp(3.25rem,min(9vw,10.5vh),7.5rem)] leading-[1.02] tracking-[-0.03em] ${
-													active ? 'font-bold' : 'font-light'
+													active ? 'font-medium' : 'font-light'
 												}`}
 											>
 												{title}

@@ -1,14 +1,14 @@
 import LandingSection from '@/components/LandingSection'
-import IntroPreviewSection from '@/components/IntroPreviewSection'
 import WorkSection from '@/components/WorkSection'
+import IntroPreviewSection from '@/components/IntroPreviewSection'
 import ResumeSection from '@/components/ResumeSection'
 
 export default function HomePage() {
 	return (
 		<>
 			<LandingSection />
-			<IntroPreviewSection />
 			<WorkSection />
+			<IntroPreviewSection />
 			<ResumeSection />
 		</>
 	)

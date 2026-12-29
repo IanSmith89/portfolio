@@ -6,6 +6,7 @@ import Circle from '@/lib/Circle'
 import Flash from '@/lib/Flash'
 import LinedBlob from '@/lib/LinedBlob'
 import SolidBlob from '@/lib/SolidBlob'
+import SlashDivider from '@/lib/SlashDivider'
 
 type WorkflowStage = {
 	number: string
@@ -108,11 +109,12 @@ export default function ProcessWorkflow() {
 								isActive ? 'border-accent z-10' : ''
 							}`}
 						>
-							<div className="flex items-baseline gap-4">
+							<div className="flex items-baseline gap-3">
 								<span className="type-eyebrow text-accent text-xs w-6 shrink-0">{stage.number}</span>
+								<SlashDivider className="text-lg" />
 								<span
 									className={`text-2xl md:text-3xl tracking-tight transition-colors ${
-										isActive ? 'font-bold text-ink' : 'font-light text-ink-muted hover:text-ink'
+										isActive ? 'font-medium text-ink' : 'font-light text-ink-muted hover:text-ink'
 									}`}
 								>
 									{stage.title}
@@ -130,15 +132,17 @@ export default function ProcessWorkflow() {
 			</div>
 
 			<div className="lg:col-span-7" role="tabpanel">
-				<div className="relative p-6 md:p-8 rounded-[2px] bg-surface-card border border-line overflow-hidden space-y-6">
+				<div className="relative p-6 md:p-8 bg-surface-card border border-line overflow-hidden space-y-6">
 					<StageAccent index={activeIndex} />
 
 					<div className="relative z-10 space-y-3">
-						<p className="type-eyebrow text-accent">
-							Stage {activeStage.number} of {String(WORKFLOW_STAGES.length).padStart(2, '0')}
+						<p className="type-eyebrow text-xs flex items-center gap-2">
+							<span className="text-accent">Stage {activeStage.number}</span>
+							<SlashDivider />
+							<span className="text-ink-muted">{String(WORKFLOW_STAGES.length).padStart(2, '0')}</span>
 						</p>
-						<h3 className="type-display-md font-bold text-ink">{activeStage.title}</h3>
-						<p className="text-lg font-medium text-ink/85">{activeStage.tagline}</p>
+						<h3 className="type-display-md font-medium text-ink">{activeStage.title}</h3>
+						<p className="text-lg font-normal text-ink-muted">{activeStage.tagline}</p>
 					</div>
 
 					<p className="relative z-10 type-lead text-ink-muted">{activeStage.description}</p>

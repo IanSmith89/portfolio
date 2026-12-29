@@ -12,7 +12,7 @@ export default function List({ children, ordered = false }: ListProps) {
 			<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700">
 				<div className={ordered ? 'flex items-start gap-3' : ''}>
 					{ordered ? (
-						<div className="min-w-6 min-h-6 flex items-center justify-center rounded-[2px] bg-ink text-ink-inverse text-xs font-medium">
+						<div className="min-w-6 min-h-6 flex items-center justify-center bg-ink text-ink-inverse text-xs font-medium">
 							{i + 1}
 						</div>
 					) : null}

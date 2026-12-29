@@ -14,10 +14,7 @@ export default function Footer() {
 				<div className="grid grid-cols-1 lg:grid-cols-12 gap-y-10 lg:gap-x-12 pb-12 border-b border-line items-start">
 					<div className="lg:col-span-6 flex flex-col gap-6">
 						<div className="space-y-4">
-							<h2 className="type-display-lg text-ink">
-								<span className="font-light text-ink-muted">Let&apos;s</span>{' '}
-								<span className="font-bold">Connect</span>
-							</h2>
+							<h2 className="type-display-md font-medium text-ink">Let&apos;s Connect</h2>
 							<p className="type-lead text-ink-muted max-w-xl">
 								Reach out about staff engineering and leadership roles, design systems consulting,
 								portfolio feedback, or just to say hello.
@@ -42,7 +39,7 @@ export default function Footer() {
 					</div>
 
 					<div className="lg:col-span-6">
-						<div className="p-5 md:p-6 rounded-[2px] bg-surface-card border border-line">
+						<div className="p-5 md:p-6 bg-surface-card border border-line">
 							<ContactForm />
 						</div>
 					</div>

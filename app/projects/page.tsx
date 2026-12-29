@@ -19,7 +19,7 @@ export default function ProjectsPage() {
 				<EditorialGrid className="items-end">
 					<div className="md:col-span-8 space-y-5">
 						<h1 className="type-display-xl text-ink">
-							<span className="font-bold">Selected</span>{' '}
+							<span className="font-medium">Selected</span>{' '}
 							<span className="font-light text-ink-muted">Work</span>
 						</h1>
 						<p className="type-lead text-ink-muted max-w-2xl">
@@ -29,7 +29,7 @@ export default function ProjectsPage() {
 					</div>
 					<div className="md:col-span-4 flex md:justify-end items-center gap-6">
 						<div className="text-left md:text-right">
-							<p className="text-3xl md:text-4xl font-bold text-ink">{projects.length}</p>
+							<p className="text-3xl md:text-4xl font-medium text-ink">{projects.length}</p>
 							<p className="type-eyebrow text-ink-muted text-[11px]">Total Case Studies</p>
 						</div>
 						<Circle
@@ -44,7 +44,7 @@ export default function ProjectsPage() {
 			<EditorialSection surface="alt" spacing="default">
 				<div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 md:mb-14">
 					<h2 className="type-display-md text-ink">
-						<span className="font-bold">Flagship</span>{' '}
+						<span className="font-medium">Flagship</span>{' '}
 						<span className="font-light text-ink-muted">Case Studies</span>
 					</h2>
 					<p className="text-sm text-ink-muted max-w-md">
@@ -58,7 +58,7 @@ export default function ProjectsPage() {
 			<EditorialSection surface="base" spacing="default" bordered={false}>
 				<div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 md:mb-14">
 					<h2 className="type-display-md text-ink">
-						<span className="font-bold">Additional</span>{' '}
+						<span className="font-medium">Additional</span>{' '}
 						<span className="font-light text-ink-muted">Projects</span>
 					</h2>
 					<p className="text-sm text-ink-muted max-w-md">

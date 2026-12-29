@@ -1,14 +1,12 @@
 import EditorialSection from '@/lib/EditorialSection'
 import Link from '@/lib/Link'
 import ThemeImage from '@/lib/ThemeImage'
-import Button from '@/lib/Button'
-import ForwardArrowIcon from '@/lib/ForwardArrowIcon'
 import ScrollAnimation from './ScrollAnimation'
 import { COMPANY_LOGOS } from '@/data/career'
 
 export default function ResumeSection() {
 	return (
-		<EditorialSection id="resume" surface="alt" spacing="default" bordered={false}>
+		<EditorialSection id="resume" surface="base" spacing="default" bordered={false}>
 			<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700">
 				<div className="flex flex-col gap-12 md:gap-16 items-center text-center">
 					<h2 className="text-2xl md:text-3xl font-medium text-ink max-w-2xl leading-snug">
@@ -40,15 +38,9 @@ export default function ResumeSection() {
 					</div>
 
 					<ScrollAnimation classNameInView="transition-all translate-y-0 duration-700 delay-[500ms]">
-						<Button
-							href="/resume"
-							size="large"
-							EndIcon={
-								<ForwardArrowIcon className="transition-transform duration-200 group-hover:translate-x-1" />
-							}
-						>
+						<Link href="/resume" variant="text" arrow="right" className="text-base">
 							View My Resume
-						</Button>
+						</Link>
 					</ScrollAnimation>
 				</div>
 			</ScrollAnimation>

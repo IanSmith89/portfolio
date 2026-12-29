@@ -32,24 +32,24 @@ export default function LandingSection() {
 		<section className="relative w-full min-h-[calc(100svh-4rem)] md:min-h-[calc(100svh-72px)] bg-surface border-b border-line transition-colors overflow-hidden flex flex-col">
 			<div className="relative flex-1 w-full flex flex-col justify-between md:block">
 				{/* Oversized hero text positioned high on the left over the collage */}
-				<div className="relative md:absolute md:inset-0 z-20 pointer-events-none flex items-start">
+				<div className="relative z-20 pointer-events-none flex items-start">
 					<div className="container pt-8 pb-8 md:pt-12 lg:pt-12 md:pb-12">
 						<div className="pointer-events-auto max-w-full md:max-w-[82%] lg:max-w-[68%] flex flex-col gap-7 md:gap-8">
-							<h1 className="text-[clamp(2.65rem,min(7.8vw,13.2vh),8.25rem)] lg:text-[clamp(3.25rem,min(7.6vw,10.2vh),7.75rem)] leading-[1.02] tracking-[-0.035em] text-ink drop-shadow-[0_2px_20px_var(--surface-base)]">
+							<h1 className="type-display-lg leading-[1.04] text-ink drop-shadow-[0_2px_20px_var(--surface-base)]">
 								<span className="md:block">
-									<span className="lg:block font-bold">Ian J. Smith</span>{' '}
-									<span className="lg:block font-light text-ink/75">is a</span>
+									<span className="lg:block font-medium">Ian J. Smith</span>{' '}
+									<span className="lg:block font-light text-ink-muted">is a</span>
 								</span>{' '}
-								<span className="md:block font-bold">
+								<span className="md:block font-medium">
 									<span className="lg:block">human-</span>
 									<span className="lg:block">centered</span>
 								</span>{' '}
-								<span className="md:block font-bold">engineer</span>{' '}
-								<span className="md:block font-light text-ink/75">in Denver.</span>
+								<span className="md:block font-medium">engineer</span>{' '}
+								<span className="md:block font-light text-ink-muted">in Denver.</span>
 							</h1>
 							<div className="hidden md:flex flex-wrap items-center gap-3">
 								<Button
-									href="#overview"
+									href="#featured-projects"
 									size="large"
 									EndIcon={
 										<DownArrowIcon className="w-4 transition-transform duration-200 group-hover:translate-y-0.5" />

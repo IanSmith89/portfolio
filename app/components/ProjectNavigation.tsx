@@ -23,7 +23,7 @@ export default function ProjectNavigation({ previousProject, nextProject }: Proj
 					<BackArrowIcon className="w-5 h-5 text-ink-muted group-hover:text-accent transition-all duration-200 group-hover:-translate-x-1 shrink-0" />
 					<div className="text-right space-y-1.5 min-w-0">
 						<p className="type-eyebrow text-ink-muted text-[11px]">Previous Project</p>
-						<h4 className="text-2xl md:text-3xl font-bold tracking-tight text-ink group-hover:text-accent transition-colors truncate">
+						<h4 className="text-2xl md:text-3xl font-medium tracking-tight text-ink group-hover:text-accent transition-colors truncate">
 							{previousProject.title.short.text}
 						</h4>
 						<p className="text-sm text-ink-muted truncate">{previousProject.title.short.subtitle}</p>
@@ -36,7 +36,7 @@ export default function ProjectNavigation({ previousProject, nextProject }: Proj
 				>
 					<div className="text-left space-y-1.5 min-w-0">
 						<p className="type-eyebrow text-ink-muted text-[11px]">Next Project</p>
-						<h4 className="text-2xl md:text-3xl font-bold tracking-tight text-ink group-hover:text-accent transition-colors truncate">
+						<h4 className="text-2xl md:text-3xl font-medium tracking-tight text-ink group-hover:text-accent transition-colors truncate">
 							{nextProject.title.short.text}
 						</h4>
 						<p className="text-sm text-ink-muted truncate">{nextProject.title.short.subtitle}</p>

@@ -81,13 +81,13 @@ export default function ImageComparison({ block }: { block: ImageCompareBlock })
                                 [&::-webkit-slider-thumb]:w-[84px]
                                 [&::-webkit-slider-thumb]:h-[40px]
                                 [&::-webkit-slider-thumb]:appearance-none
-                                [&::-webkit-slider-thumb]:rounded-[2px]
+                                [&::-webkit-slider-thumb]:rounded-none
                                 
                                 [&::-moz-range-thumb]:pointer-events-auto
                                 [&::-moz-range-thumb]:w-[84px]
                                 [&::-moz-range-thumb]:h-[40px]
                                 [&::-moz-range-thumb]:appearance-none
-                                [&::-moz-range-thumb]:rounded-[2px]
+                                [&::-moz-range-thumb]:rounded-none
                                 "
 						type="range"
 						min="0"

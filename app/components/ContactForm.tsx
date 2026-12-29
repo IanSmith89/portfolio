@@ -52,15 +52,15 @@ export default function ContactForm() {
 
 	if (isSending)
 		return (
-			<div className="w-full py-12 flex items-center justify-center bg-surface-alt border border-line rounded-[2px]">
+			<div className="w-full py-12 flex items-center justify-center bg-surface-alt border border-line">
 				<Loading message="Message sending" />
 			</div>
 		)
 
 	if (isResponseOk)
 		return (
-			<div className="w-full p-8 flex flex-col gap-4 items-center justify-center bg-surface-alt border border-line rounded-[2px]">
-				<h4 className="font-bold text-xl text-ink">Message Sent!</h4>
+			<div className="w-full p-8 flex flex-col gap-4 items-center justify-center bg-surface-alt border border-line">
+				<h4 className="font-medium text-xl text-ink">Message Sent!</h4>
 				<p className="text-sm text-ink-muted text-center">
 					Thank you for reaching out. I&apos;ll get back to you as soon as I can.
 				</p>

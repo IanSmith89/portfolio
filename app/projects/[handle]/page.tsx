@@ -5,7 +5,9 @@ import { flagshipProjects, getProjectByHandle, projects } from '@/data/projects'
 import { Project, Section } from '@/utils/types'
 import Button from '@/lib/Button'
 import Link from '@/lib/Link'
+import Badge from '@/lib/Badge'
 import BackArrowIcon from '@/lib/BackArrowIcon'
+import SlashDivider from '@/lib/SlashDivider'
 import Blob from '@/lib/Blob'
 import Circle from '@/lib/Circle'
 import Flash from '@/lib/Flash'
@@ -102,21 +104,15 @@ function FlagshipHero({ project, flagshipIndex }: { project: Project; flagshipIn
 						<span>Back to All Projects</span>
 					</Link>
 					<div className="flex items-center gap-2">
-						<span className="px-2 py-0.5 rounded-[2px] text-[11px] font-medium border border-line-strong bg-surface-card text-ink-muted">
-							Flagship Case Study
-						</span>
-						{status === 'coming-soon' ? (
-							<span className="px-2 py-0.5 rounded-[2px] text-[11px] font-medium border border-accent/30 bg-accent-soft text-accent">
-								Coming Soon
-							</span>
-						) : null}
+						<Badge>Flagship Case Study</Badge>
+						{status === 'coming-soon' ? <Badge variant="orange">Coming Soon</Badge> : null}
 					</div>
 				</div>
 
 				<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
 					<div className="lg:col-span-10 space-y-5">
 						<h1 className="type-display-lg text-ink">
-							<span className="font-bold">{title.long.text}:</span>{' '}
+							<span className="font-medium">{title.long.text}:</span>{' '}
 							<span className="font-light text-ink-muted">{title.long.subtitle}</span>
 						</h1>
 						<p className="type-lead text-ink-muted max-w-3xl">{description}</p>
@@ -152,7 +148,7 @@ function FlagshipHero({ project, flagshipIndex }: { project: Project; flagshipIn
 							{tags.map((tag) => (
 								<span
 									key={tag}
-									className="text-[11px] px-2 py-0.5 rounded-[2px] bg-surface-alt border border-line text-ink-muted"
+									className="text-[11px] px-2 py-0.5 bg-surface-alt border border-line text-ink-muted"
 								>
 									{tag}
 								</span>
@@ -162,7 +158,7 @@ function FlagshipHero({ project, flagshipIndex }: { project: Project; flagshipIn
 				</dl>
 
 				{coverImage ? (
-					<div className="rounded-[2px] border border-line bg-surface-card overflow-hidden p-2 md:p-4">
+					<div className="border border-line bg-surface-card overflow-hidden p-2 md:p-4">
 						<Image
 							alt={coverImage.alt || title.long.text}
 							src={coverImage.src}
@@ -191,7 +187,7 @@ function SecondaryHero({ project }: { project: Project }) {
 						<span>Back to All Projects</span>
 					</Link>
 					<div className="flex items-center gap-2">
-						<span className="px-2 py-0.5 rounded-[2px] text-[11px] font-medium border border-line-strong bg-surface-card text-ink-muted">
+						<span className="px-2 py-0.5 text-[11px] font-medium border border-line-strong bg-surface-card text-ink-muted">
 							{status === 'nda' ? 'NDA Technical Note' : 'Case Study'}
 						</span>
 					</div>
@@ -200,31 +196,24 @@ function SecondaryHero({ project }: { project: Project }) {
 				<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 					<div className={`${coverImage ? 'lg:col-span-6' : 'lg:col-span-9'} space-y-5`}>
 						<h1 className="type-display-md text-ink">
-							<span className="font-bold">{title.long.text}:</span>{' '}
+							<span className="font-medium">{title.long.text}:</span>{' '}
 							<span className="font-light text-ink-muted">{title.long.subtitle}</span>
 						</h1>
 						<p className="type-lead text-ink-muted">{description}</p>
 
-						<div className="flex flex-wrap gap-x-6 gap-y-2 py-4 border-y border-line text-sm">
-							<div>
-								<span className="text-ink-muted">Company: </span>
-								<span className="font-medium text-ink">{company}</span>
-							</div>
-							<div>
-								<span className="text-ink-muted">Role: </span>
-								<span className="font-medium text-ink">{role}</span>
-							</div>
-							<div>
-								<span className="text-ink-muted">Year: </span>
-								<span className="font-medium text-ink">{year}</span>
-							</div>
+						<div className="flex flex-wrap items-center gap-x-3 gap-y-2 py-4 border-y border-line text-sm">
+							<span className="font-medium text-ink">{company}</span>
+							<SlashDivider />
+							<span className="font-light text-ink-muted">{role}</span>
+							<SlashDivider />
+							<span className="type-eyebrow text-accent text-xs">{year}</span>
 						</div>
 
 						<div className="flex flex-wrap gap-1.5">
 							{tags.map((tag) => (
 								<span
 									key={tag}
-									className="text-[11px] px-2 py-0.5 rounded-[2px] bg-surface-alt border border-line text-ink-muted"
+									className="text-[11px] px-2 py-0.5 bg-surface-alt border border-line text-ink-muted"
 								>
 									{tag}
 								</span>
@@ -241,7 +230,7 @@ function SecondaryHero({ project }: { project: Project }) {
 					</div>
 
 					{coverImage ? (
-						<div className="lg:col-span-6 rounded-[2px] border border-line bg-surface-card overflow-hidden p-2">
+						<div className="lg:col-span-6 border border-line bg-surface-card overflow-hidden p-2">
 							<Image
 								alt={coverImage.alt || title.long.text}
 								src={coverImage.src}
@@ -287,11 +276,12 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 					<div className="container space-y-6">
 						<div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
 							<h2 className="text-xl md:text-2xl text-ink">
-								<span className="font-bold">
+								<span className="font-medium">
 									{status === 'coming-soon' ? 'Planned Chapters' : 'Case Study Chapters'}
 								</span>{' '}
+								<SlashDivider />{' '}
 								<span className="font-light text-ink-muted">
-									({String(chapters.length).padStart(2, '0')})
+									{String(chapters.length).padStart(2, '0')}
 								</span>
 							</h2>
 							{status === 'coming-soon' ? (
@@ -309,10 +299,10 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 							{chapters.map((chapter, i) => (
 								<div
 									key={chapter.id}
-									className="p-6 rounded-[2px] bg-surface-card border border-line space-y-2.5"
+									className="p-6 bg-surface-card border border-line space-y-2.5"
 								>
 									<p className="type-eyebrow text-accent text-xs">{String(i + 1).padStart(2, '0')}</p>
-									<h3 className="text-lg font-bold text-ink">{chapter.title}</h3>
+									<h3 className="text-lg font-medium text-ink">{chapter.title}</h3>
 									<p className="text-sm text-ink-muted leading-relaxed">{chapter.summary}</p>
 								</div>
 							))}
@@ -333,9 +323,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 			{status === 'nda' && sections.length === 0 ? (
 				<section className="bg-surface-alt border-b border-line py-14 md:py-20 transition-colors">
 					<div className="container max-w-4xl space-y-8">
-						<div className="p-6 md:p-8 rounded-[2px] bg-surface-card border border-line space-y-5">
+						<div className="p-6 md:p-8 bg-surface-card border border-line space-y-5">
 							<p className="type-eyebrow text-accent text-xs">NDA Protected Work</p>
-							<h2 className="text-2xl md:text-3xl font-bold text-ink">
+							<h2 className="text-2xl md:text-3xl font-medium text-ink">
 								Technical &amp; UX Highlights
 							</h2>
 							<p className="text-base text-ink-muted leading-relaxed">
@@ -375,11 +365,12 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 							key={i}
 							className="bg-surface-alt border-b border-line py-12 md:py-16 transition-colors"
 						>
-							<div className="container flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+							<div className="container flex flex-wrap items-baseline gap-x-3 gap-y-2">
 								<span className="type-eyebrow text-accent text-xs">
 									Section {String(headerSectionNumber).padStart(2, '0')}
 								</span>
-								<h2 className="type-display-md font-bold text-ink">{section.title}</h2>
+								<SlashDivider className="type-eyebrow text-xs" />
+								<h2 className="type-display-md font-medium text-ink">{section.title}</h2>
 							</div>
 						</section>
 					)

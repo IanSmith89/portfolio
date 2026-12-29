@@ -57,7 +57,7 @@ export default function Content({ block }: ContentProps) {
 									key={title + text}
 									classNameInView={`transition-all translate-y-0 duration-700 delay-[${Math.min(i, 6) * 100}ms]`}
 								>
-									<div className="h-full p-6 rounded-[2px] border border-line bg-surface-card flex flex-col items-center text-center">
+									<div className="h-full p-6 border border-line bg-surface-card flex flex-col items-center text-center">
 										{href ? (
 											<Link
 												href={href}
@@ -70,7 +70,7 @@ export default function Content({ block }: ContentProps) {
 										) : (
 											ImageComponent
 										)}
-										<h4 className="text-base md:text-lg font-bold text-ink mb-2">{title}</h4>
+										<h4 className="text-base md:text-lg font-medium text-ink mb-2">{title}</h4>
 										<Markdown className="text-center text-sm mb-0" text={text} />
 									</div>
 								</ScrollAnimation>
@@ -97,7 +97,7 @@ export default function Content({ block }: ContentProps) {
 											<Markdown key={p} text={p} />
 										))}
 									</div>
-									<div className="md:col-span-7 lg:col-span-8 order-1 md:order-none rounded-[2px] border border-line bg-surface-card overflow-hidden p-2 md:p-3">
+									<div className="md:col-span-7 lg:col-span-8 order-1 md:order-none border border-line bg-surface-card overflow-hidden p-2 md:p-3">
 										<ThemeImage
 											alt={c.image.alt || ''}
 											srcLight={c.image.src.light}

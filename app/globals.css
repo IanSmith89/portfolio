@@ -182,7 +182,7 @@
 	width: 100%;
 	max-width: 96rem;
 	margin-inline: auto;
-	padding-inline: clamp(1rem, 2.5vw, 2.5rem);
+	padding-inline: var(--page-gutter);
 }
 
 @utility animate-delay-* {
@@ -200,14 +200,14 @@
 
 @utility type-display-lg {
 	font-size: clamp(2.25rem, 5.5vw, 5.5rem);
-	line-height: 0.98;
+	line-height: 1.06;
 	letter-spacing: -0.03em;
 	font-weight: 500;
 }
 
 @utility type-display-md {
 	font-size: clamp(1.75rem, 3.25vw, 3.25rem);
-	line-height: 1.06;
+	line-height: 1.14;
 	letter-spacing: -0.025em;
 	font-weight: 500;
 }
@@ -228,11 +228,12 @@
 
 @layer base {
 	:root {
+		--page-gutter: clamp(1rem, 2.5vw, 2.5rem);
 		--surface-base: #f6f8fb;
 		--surface-alt: #edf1f7;
 		--surface-card: #ffffff;
 		--ink-primary: #121526;
-		--ink-muted: #525b75;
+		--ink-muted: #606a85;
 		--ink-inverse: #f6f8fb;
 		--line-subtle: rgba(18, 21, 38, 0.08);
 		--line-strong: rgba(18, 21, 38, 0.18);
@@ -247,7 +248,7 @@
 		--surface-alt: #151828;
 		--surface-card: #1c2035;
 		--ink-primary: #f3f5fa;
-		--ink-muted: #98a1bc;
+		--ink-muted: #8690ad;
 		--ink-inverse: #0e101a;
 		--line-subtle: rgba(243, 245, 250, 0.08);
 		--line-strong: rgba(243, 245, 250, 0.18);
@@ -286,6 +287,51 @@
 	animation-fill-mode: both;
 }
 
+.hamburger-menu-icon .hamburger-part {
+	stroke-dasharray: 100;
+	stroke-dashoffset: 0;
+	opacity: 1;
+	transition:
+		stroke-dashoffset 280ms cubic-bezier(0.22, 1, 0.36, 1) 60ms,
+		opacity 220ms ease 60ms;
+}
+
+.hamburger-menu-icon .hamburger-x {
+	stroke-dasharray: 100;
+	stroke-dashoffset: 100;
+	opacity: 0;
+	transition:
+		stroke-dashoffset 240ms cubic-bezier(0.22, 1, 0.36, 1),
+		opacity 180ms ease;
+}
+
+.hamburger-menu-icon.is-open .hamburger-part {
+	transition-delay: 0ms;
+	opacity: 0;
+}
+
+.hamburger-menu-icon.is-open .hamburger-dome,
+.hamburger-menu-icon.is-open .hamburger-patty {
+	stroke-dashoffset: 100;
+}
+
+.hamburger-menu-icon.is-open .hamburger-lettuce,
+.hamburger-menu-icon.is-open .hamburger-base {
+	stroke-dashoffset: -100;
+}
+
+.hamburger-menu-icon.is-open .hamburger-x1 {
+	stroke-dashoffset: 0;
+	opacity: 1;
+	transition-delay: 80ms;
+}
+
+.hamburger-menu-icon.is-open .hamburger-x2 {
+	stroke-dashoffset: 0;
+	opacity: 1;
+	transition-delay: 135ms;
+}
+
 @media (prefers-reduced-motion: reduce) {
 	html {
 		scroll-behavior: auto !important;
@@ -293,5 +339,10 @@
 
 	.menu-link-enter {
 		animation: none !important;
+	}
+
+	.hamburger-menu-icon .hamburger-part,
+	.hamburger-menu-icon .hamburger-x {
+		transition: none !important;
 	}
 }

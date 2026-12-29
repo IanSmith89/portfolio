@@ -28,7 +28,7 @@ export default function TextArea({
 					ref={ref}
 					{...rest}
 					aria-describedby={`${name}-helper`}
-					className={`p-3 block w-full rounded-[2px] text-sm bg-surface text-ink placeholder:text-ink-muted/60 border focus:outline-none transition-colors ${borderClasses}`}
+					className={`p-3 block w-full rounded-none text-sm bg-surface text-ink placeholder:text-ink-muted/60 border focus:outline-none transition-colors ${borderClasses}`}
 					id={name}
 					name={name}
 				/>

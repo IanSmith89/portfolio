@@ -38,9 +38,8 @@ export default function AboutPage() {
 							<span className="type-eyebrow text-ink-muted">Denver, Colorado</span>
 						</div>
 
-						<h1 className="type-display-xl text-ink">
-							<span className="font-bold">Hi there,</span>{' '}
-							<span className="font-light text-ink-muted">I&apos;m Ian.</span>
+						<h1 className="type-display-xl font-medium text-ink">
+							Hi there, I&apos;m Ian
 						</h1>
 
 						<div className="space-y-4 max-w-2xl">
@@ -95,7 +94,7 @@ export default function AboutPage() {
 			<EditorialSection surface="alt" spacing="default" bordered={false}>
 				<div className="space-y-10">
 					<h2 className="type-display-md text-ink">
-						<span className="font-bold">Outside</span>{' '}
+						<span className="font-medium">Outside</span>{' '}
 						<span className="font-light text-ink-muted">the Editor</span>
 					</h2>
 
@@ -103,9 +102,9 @@ export default function AboutPage() {
 						{INTERESTS.map((interest) => (
 							<div
 								key={interest.title}
-								className="p-6 rounded-[2px] bg-surface-card border border-line space-y-3"
+								className="p-6 bg-surface-card border border-line space-y-3"
 							>
-								<h3 className="text-xl font-bold text-ink">{interest.title}</h3>
+								<h3 className="text-xl font-medium text-ink">{interest.title}</h3>
 								<p className="text-sm md:text-base text-ink-muted leading-relaxed">{interest.body}</p>
 							</div>
 						))}

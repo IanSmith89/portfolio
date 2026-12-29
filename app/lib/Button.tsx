@@ -29,7 +29,7 @@ export default function Button({
 		let classes =
 			'group transition-colors inline-flex items-center justify-center gap-x-2 font-medium border disabled:opacity-50 disabled:pointer-events-none cursor-pointer'
 
-		if (variant !== 'link') classes += ' rounded-[2px]'
+		if (variant !== 'link') classes += ' rounded-none'
 
 		if (!isLink)
 			classes +=

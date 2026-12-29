@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import EditorialSection, { EditorialGrid } from '@/lib/EditorialSection'
 import SolidBlob from '@/lib/SolidBlob'
 import Button from '@/lib/Button'
+import SlashDivider from '@/lib/SlashDivider'
 import ProcessWorkflow from '@/components/ProcessWorkflow'
 
 export const metadata: Metadata = {
@@ -54,8 +55,8 @@ export default function ProcessPage() {
 				<EditorialGrid className="items-end">
 					<div className="md:col-span-9 space-y-5">
 						<h1 className="type-display-xl text-ink">
-							<span className="font-bold">Design roots,</span>{' '}
-							<span className="font-light text-ink-muted">systems craft.</span>
+							<span className="font-medium">Design roots</span> <SlashDivider />{' '}
+							<span className="font-light text-ink-muted">systems thinking</span>
 						</h1>
 						<p className="type-lead text-ink-muted max-w-2xl">
 							I work comfortably across every stage of the software development lifecycle, bridging visual
@@ -72,7 +73,7 @@ export default function ProcessPage() {
 			<EditorialSection surface="alt" spacing="default">
 				<div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 md:mb-14">
 					<h2 className="type-display-md text-ink">
-						<span className="font-bold">End-to-End</span>{' '}
+						<span className="font-medium">End-to-End</span>{' '}
 						<span className="font-light text-ink-muted">Workflow</span>
 					</h2>
 					<p className="text-sm text-ink-muted max-w-md">
@@ -86,7 +87,7 @@ export default function ProcessPage() {
 				<div className="space-y-10">
 					<div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
 						<h2 className="type-display-md text-ink">
-							<span className="font-bold">Technical</span>{' '}
+							<span className="font-medium">Technical</span>{' '}
 							<span className="font-light text-ink-muted">Stack</span>
 						</h2>
 						<p className="text-sm text-ink-muted max-w-md">
@@ -98,9 +99,9 @@ export default function ProcessPage() {
 						{STACK_GROUPS.map((group) => (
 							<div
 								key={group.category}
-								className="p-6 rounded-[2px] bg-surface-card border border-line space-y-4"
+								className="p-6 bg-surface-card border border-line space-y-4"
 							>
-								<h3 className="text-base font-bold text-ink border-b border-line pb-3">
+								<h3 className="text-base font-medium text-ink border-b border-line pb-3">
 									{group.category}
 								</h3>
 								<ul className="space-y-2.5 text-sm text-ink-muted">
@@ -119,7 +120,7 @@ export default function ProcessPage() {
 			<EditorialSection surface="alt" spacing="default" bordered={false}>
 				<div className="space-y-10">
 					<h2 className="type-display-md text-ink">
-						<span className="font-bold">Craft &amp;</span>{' '}
+						<span className="font-medium">Craft &amp;</span>{' '}
 						<span className="font-light text-ink-muted">Philosophy</span>
 					</h2>
 
@@ -127,10 +128,10 @@ export default function ProcessPage() {
 						{PRINCIPLES.map((principle) => (
 							<div
 								key={principle.number}
-								className="p-6 rounded-[2px] bg-surface-card border border-line space-y-3"
+								className="p-6 bg-surface-card border border-line space-y-3"
 							>
 								<p className="type-eyebrow text-accent text-xs">{principle.number}</p>
-								<h3 className="text-xl font-bold text-ink">{principle.title}</h3>
+								<h3 className="text-xl font-medium text-ink">{principle.title}</h3>
 								<p className="text-sm md:text-base text-ink-muted leading-relaxed">{principle.body}</p>
 							</div>
 						))}

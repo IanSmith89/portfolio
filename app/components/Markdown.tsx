@@ -31,7 +31,7 @@ export default function Markdown({ className = '', text }: MarkdownProps) {
 				},
 				strong({ children, ...rest }) {
 					return (
-						<strong {...rest} className={`prose font-semibold text-ink ${className}`}>
+						<strong {...rest} className={`prose font-medium text-ink ${className}`}>
 							{children}
 						</strong>
 					)

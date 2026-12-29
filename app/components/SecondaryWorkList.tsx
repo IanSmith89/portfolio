@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Image from 'next/image'
 import Link from '@/lib/Link'
 import ForwardArrowIcon from '@/lib/ForwardArrowIcon'
+import SlashDivider from '@/lib/SlashDivider'
 import { PROJECTS_URL } from '@/utils/constants'
 import type { Project } from '@/utils/types'
 
@@ -38,14 +39,14 @@ export default function SecondaryWorkList({ projects }: SecondaryWorkListProps) 
 									<h3
 										className={`text-xl md:text-2xl tracking-tight transition-colors truncate ${
 											isActive
-												? 'font-bold text-ink'
+												? 'font-medium text-ink'
 												: 'font-medium text-ink lg:font-light lg:text-ink-muted group-hover:text-ink group-focus-visible:text-ink'
 										}`}
 									>
 										{project.title.short.text}
 									</h3>
 									{project.status === 'nda' ? (
-										<span className="px-2 py-0.5 rounded-[2px] text-[11px] font-medium border border-line-strong bg-surface-alt text-ink-muted shrink-0">
+										<span className="px-2 py-0.5 text-[11px] font-medium border border-line-strong bg-surface-alt text-ink-muted shrink-0">
 											NDA
 										</span>
 									) : null}
@@ -67,14 +68,15 @@ export default function SecondaryWorkList({ projects }: SecondaryWorkListProps) 
 			</div>
 
 			<div className="hidden lg:block lg:col-span-5 lg:sticky lg:top-28">
-				<div className="p-6 rounded-[2px] border border-line bg-surface-card space-y-5">
-					<div className="flex items-center justify-between gap-3">
+				<div className="p-6 border border-line bg-surface-card space-y-5">
+					<div className="flex flex-wrap items-center gap-2 text-xs">
 						<span className="type-eyebrow text-ink-muted">{activeProject.company}</span>
-						<span className="text-xs text-ink-muted">{activeProject.year}</span>
+						<SlashDivider className="type-eyebrow text-xs" />
+						<span className="text-ink-muted font-light">{activeProject.year}</span>
 					</div>
 
 					{activeProject.coverImage ? (
-						<div className="relative aspect-[16/10] w-full rounded-[2px] overflow-hidden border border-line bg-surface">
+						<div className="relative aspect-[16/10] w-full overflow-hidden border border-line bg-surface">
 							<Image
 								key={activeProject.handle}
 								alt={activeProject.coverImage.alt || activeProject.title.short.text}
@@ -85,8 +87,8 @@ export default function SecondaryWorkList({ projects }: SecondaryWorkListProps) 
 							/>
 						</div>
 					) : (
-						<div className="p-5 rounded-[2px] border border-line bg-surface space-y-2">
-							<span className="inline-block px-2 py-0.5 rounded-[2px] text-[11px] font-medium border border-line-strong bg-surface-alt text-accent">
+						<div className="p-5 border border-line bg-surface space-y-2">
+							<span className="inline-block px-2 py-0.5 text-[11px] font-medium border border-line-strong bg-surface-alt text-accent">
 								NDA Protected Technical Note
 							</span>
 							<p className="text-sm text-ink font-medium">{activeProject.title.long.subtitle}</p>
@@ -100,7 +102,7 @@ export default function SecondaryWorkList({ projects }: SecondaryWorkListProps) 
 						{activeProject.tags.map((tag) => (
 							<span
 								key={tag}
-								className="text-[11px] px-2 py-0.5 rounded-[2px] bg-surface-alt border border-line text-ink-muted"
+								className="text-[11px] px-2 py-0.5 bg-surface-alt border border-line text-ink-muted"
 							>
 								{tag}
 							</span>

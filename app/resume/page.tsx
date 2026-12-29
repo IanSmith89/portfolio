@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import EditorialSection, { EditorialGrid } from '@/lib/EditorialSection'
+import EditorialSection from '@/lib/EditorialSection'
 import Button from '@/lib/Button'
 import ExternalArrowIcon from '@/lib/ExternalArrowIcon'
 import { CAREER_HISTORY, CERTIFICATES, EDUCATION, RESUME_SKILLS } from '@/data/career'
@@ -15,17 +15,14 @@ export default function ResumePage() {
 	return (
 		<>
 			<EditorialSection surface="base" spacing="compact">
-				<EditorialGrid className="items-end">
-					<div className="md:col-span-8 space-y-5">
-						<h1 className="type-display-xl text-ink">
-							<span className="font-bold">Resume</span>
-						</h1>
-						<p className="type-lead text-ink-muted max-w-2xl">
-							Human-Centered Engineering Leader based in Denver, CO. Focused on frontend architecture,
-							design systems, interactive product interfaces, accessibility, and team leadership.
-						</p>
-					</div>
-					<div className="md:col-span-4 flex md:justify-end">
+				<div className="max-w-2xl space-y-5">
+					<h1 className="type-display-xl font-medium text-ink">Resume</h1>
+					<p className="type-lead text-ink-muted">
+						Human-centered engineering leader with 10+ years of experience. Focused on frontend
+						architecture, design systems, interactive product interfaces, accessibility, and team
+						leadership.
+					</p>
+					<div className="pt-1">
 						<Button
 							href={RESUME_GDRIVE_URL}
 							target="_blank"
@@ -34,123 +31,129 @@ export default function ResumePage() {
 								<ExternalArrowIcon className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
 							}
 						>
-							Download
+							Download PDF
 						</Button>
 					</div>
-				</EditorialGrid>
+				</div>
 			</EditorialSection>
 
-			<EditorialSection surface="alt" spacing="default">
-				<div className="flex flex-col divide-y divide-line">
-					{CAREER_HISTORY.map((entry) => (
-						<div
-							key={entry.company}
-							className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-8 first:pt-0 last:pb-0"
-						>
-							<div className="md:col-span-3">
-								<h3 className="text-xl md:text-2xl font-bold text-ink">{entry.company}</h3>
-							</div>
+			<EditorialSection surface="base" spacing="default" bordered={false}>
+				<div className="grid grid-cols-1 lg:grid-cols-12 gap-y-14 lg:gap-x-14 xl:gap-x-20 items-start">
+					{/* Left Column (~60%): Professional Experience */}
+					<div className="lg:col-span-7 space-y-6">
+						<h2 className="text-lg md:text-xl font-medium leading-snug text-ink-muted">
+							Professional Experience
+						</h2>
 
-							<div className="md:col-span-9 space-y-8">
-								{entry.roles.map((role) => (
-									<div key={`${entry.company}-${role.title}`} className="space-y-3">
-										<div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-											<p className="text-base md:text-lg font-medium text-ink">{role.title}</p>
-											<p className="type-eyebrow text-accent text-xs">
-												{role.period} · {role.location}
-											</p>
+						<div className="space-y-9">
+							{CAREER_HISTORY.map((entry) => (
+								<article key={entry.company} className="space-y-7">
+									{entry.roles.map((role, roleIndex) => (
+										<div key={`${entry.company}-${role.title}`} className="space-y-3">
+											<div className="space-y-1.5">
+												{roleIndex === 0 ? (
+													<h3 className="text-xl md:text-2xl leading-snug tracking-tight text-ink">
+														<span className="font-medium text-ink">{entry.company}</span>{' '}
+														<span aria-hidden="true" className="font-light text-ink/60 select-none">
+															{'//'}
+														</span>{' '}
+														<span className="font-light text-ink">{role.title}</span>
+													</h3>
+												) : (
+													<h4 className="text-xl md:text-2xl font-medium leading-snug tracking-tight text-ink">
+														{role.title}
+													</h4>
+												)}
+												<p className="type-eyebrow text-xs text-ink-muted">
+													{role.period} / {role.location}
+												</p>
+											</div>
+
+											<ul className="space-y-2 text-sm md:text-base text-ink-muted leading-relaxed max-w-[62ch]">
+												{role.highlights.map((highlight) => (
+													<li key={highlight} className="flex items-start gap-3">
+														<span
+															aria-hidden="true"
+															className="mt-2.5 w-1.5 h-1.5 bg-line-strong shrink-0"
+														/>
+														<span>{highlight}</span>
+													</li>
+												))}
+											</ul>
 										</div>
-										<ul className="space-y-2 text-sm md:text-base text-ink-muted leading-relaxed">
-											{role.highlights.map((highlight) => (
-												<li key={highlight} className="flex items-start gap-3">
+									))}
+								</article>
+							))}
+						</div>
+					</div>
+
+					{/* Right Column (~40%): Education, Certificates & Skills */}
+					<aside className="lg:col-span-5 space-y-12 pt-10 border-t border-line lg:pt-0 lg:border-t-0">
+						<section className="space-y-6">
+							<h2 className="text-lg md:text-xl font-medium leading-snug text-ink-muted">
+								Education
+							</h2>
+							<div className="space-y-5">
+								{EDUCATION.map((item) => (
+									<div key={item.institution} className="space-y-1.5">
+										<h3 className="text-xl md:text-2xl font-medium leading-snug tracking-tight text-ink">
+											{item.institution}
+										</h3>
+										<p className="text-base md:text-lg font-medium text-ink">{item.credential}</p>
+										<p className="type-eyebrow text-xs text-ink-muted pt-0.5">
+											{item.period} / {item.location}
+										</p>
+									</div>
+								))}
+							</div>
+						</section>
+
+						<section className="space-y-6">
+							<h2 className="text-lg md:text-xl font-medium leading-snug text-ink-muted">
+								Certificates
+							</h2>
+							<div className="space-y-6">
+								{CERTIFICATES.map((cert) => (
+									<div key={cert.institution} className="space-y-1.5">
+										<h3 className="text-xl md:text-2xl font-medium leading-snug tracking-tight text-ink">
+											{cert.institution}
+										</h3>
+										<p className="text-base md:text-lg font-medium text-ink">{cert.credential}</p>
+										<p className="type-eyebrow text-xs text-ink-muted pt-0.5">
+											{cert.period} / {cert.location}
+										</p>
+									</div>
+								))}
+							</div>
+						</section>
+
+						<section className="space-y-6">
+							<h2 className="text-lg md:text-xl font-medium leading-snug text-ink-muted">
+								Skills
+							</h2>
+							<div className="space-y-7">
+								{RESUME_SKILLS.map((group) => (
+									<div key={group.category} className="space-y-2.5">
+										<h3 className="text-base md:text-lg font-medium text-ink">{group.category}</h3>
+										<ul className="columns-1 sm:columns-2 gap-x-6 text-sm md:text-base text-ink-muted leading-relaxed">
+											{group.items.map((skill) => (
+												<li
+													key={skill}
+													className="break-inside-avoid flex items-start gap-2.5 pb-1.5"
+												>
 													<span
 														aria-hidden="true"
 														className="mt-2.5 w-1.5 h-1.5 bg-line-strong shrink-0"
 													/>
-													<span>{highlight}</span>
+													<span>{skill}</span>
 												</li>
 											))}
 										</ul>
 									</div>
 								))}
 							</div>
-						</div>
-					))}
-				</div>
-			</EditorialSection>
-
-			<EditorialSection surface="base" spacing="default">
-				<div className="space-y-10">
-					<h2 className="type-display-md text-ink">
-						<span className="font-bold">Skills</span>
-					</h2>
-
-					<div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-						{RESUME_SKILLS.map((group) => (
-							<div
-								key={group.category}
-								className="p-6 rounded-[2px] bg-surface-card border border-line space-y-4"
-							>
-								<h3 className="text-lg font-bold text-ink border-b border-line pb-3">
-									{group.category}
-								</h3>
-								<div className="flex flex-wrap gap-1.5">
-									{group.items.map((skill) => (
-										<span
-											key={skill}
-											className="text-xs px-2.5 py-1 rounded-[2px] bg-surface-alt border border-line text-ink/85"
-										>
-											{skill}
-										</span>
-									))}
-								</div>
-							</div>
-						))}
-					</div>
-				</div>
-			</EditorialSection>
-
-			<EditorialSection surface="alt" spacing="default" bordered={false}>
-				<div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12">
-					<div className="md:col-span-5 flex flex-col gap-6">
-						<h2 className="type-display-md text-ink">
-							<span className="font-bold">Education</span>
-						</h2>
-						<div className="flex-1 flex flex-col gap-4">
-							{EDUCATION.map((item) => (
-								<div
-									key={item.institution}
-									className="flex-1 p-6 rounded-[2px] bg-surface-card border border-line space-y-2"
-								>
-									<p className="type-eyebrow text-accent text-xs">
-										{item.period} · {item.location}
-									</p>
-									<h3 className="text-lg font-bold text-ink">{item.institution}</h3>
-									<p className="text-sm text-ink-muted">{item.credential}</p>
-								</div>
-							))}
-						</div>
-					</div>
-
-					<div className="md:col-span-7 flex flex-col gap-6">
-						<h2 className="type-display-md text-ink">
-							<span className="font-bold">Certificates</span>
-						</h2>
-						<div className="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-5">
-							{CERTIFICATES.map((cert) => (
-								<div
-									key={cert.institution}
-									className="h-full p-6 rounded-[2px] bg-surface-card border border-line space-y-2"
-								>
-									<p className="type-eyebrow text-accent text-xs">
-										{cert.period} · {cert.location}
-									</p>
-									<h3 className="text-lg font-bold text-ink">{cert.institution}</h3>
-									<p className="text-sm text-ink-muted">{cert.credential}</p>
-								</div>
-							))}
-						</div>
-					</div>
+						</section>
+					</aside>
 				</div>
 			</EditorialSection>
 		</>

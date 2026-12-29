@@ -3,7 +3,9 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import Link from '@/lib/Link'
+import Badge from '@/lib/Badge'
 import ForwardArrowIcon from '@/lib/ForwardArrowIcon'
+import SlashDivider from '@/lib/SlashDivider'
 import Blob from '@/lib/Blob'
 import Circle from '@/lib/Circle'
 import Flash from '@/lib/Flash'
@@ -51,14 +53,11 @@ export default function FlagshipWorkList({ projects }: FlagshipWorkListProps) {
 							}`}
 						>
 							<div className="flex items-center justify-between gap-4">
-								<div className="flex items-center gap-3">
+								<div className="flex items-center gap-2.5">
 									<span className="type-eyebrow text-accent">{number}</span>
+									<SlashDivider className="type-eyebrow text-xs" />
 									<span className="text-xs text-ink-muted">{project.year}</span>
-									{project.status === 'coming-soon' ? (
-										<span className="px-2 py-0.5 rounded-[2px] text-[11px] font-medium border border-accent/30 bg-accent-soft text-accent">
-											Coming Soon
-										</span>
-									) : null}
+									{project.status === 'coming-soon' ? <Badge variant="orange">Coming Soon</Badge> : null}
 								</div>
 								<ForwardArrowIcon className="text-ink-muted group-hover:text-accent transition-all duration-200 group-hover:translate-x-1" />
 							</div>
@@ -66,8 +65,8 @@ export default function FlagshipWorkList({ projects }: FlagshipWorkListProps) {
 							<h3
 								className={`type-display-md tracking-tight transition-colors ${
 									isActive
-										? 'font-bold text-ink'
-										: 'font-bold text-ink lg:font-light lg:text-ink-muted group-hover:text-ink group-focus-visible:text-ink'
+										? 'font-medium text-ink'
+										: 'font-medium text-ink lg:font-light lg:text-ink-muted group-hover:text-ink group-focus-visible:text-ink'
 								}`}
 							>
 								{project.title.short.text}
@@ -85,7 +84,7 @@ export default function FlagshipWorkList({ projects }: FlagshipWorkListProps) {
 							{/* Mobile / tablet compact preview */}
 							<div className="lg:hidden mt-2">
 								{project.coverImage ? (
-									<div className="relative aspect-[16/9] w-full rounded-[2px] overflow-hidden border border-line bg-surface-card">
+									<div className="relative aspect-[16/9] w-full overflow-hidden border border-line bg-surface-card">
 										<Image
 											alt={project.coverImage.alt || project.title.short.text}
 											src={project.coverImage.src}
@@ -95,7 +94,7 @@ export default function FlagshipWorkList({ projects }: FlagshipWorkListProps) {
 										/>
 									</div>
 								) : (
-									<div className="p-4 rounded-[2px] border border-line bg-surface-card space-y-2">
+									<div className="p-4 border border-line bg-surface-card space-y-2">
 										<p className="text-sm text-ink-muted leading-relaxed">{project.description}</p>
 									</div>
 								)}
@@ -107,17 +106,18 @@ export default function FlagshipWorkList({ projects }: FlagshipWorkListProps) {
 
 			{/* Desktop Sticky Editorial Collage Preview */}
 			<div className="hidden lg:block lg:col-span-5 lg:sticky lg:top-28">
-				<div className="relative p-6 rounded-[2px] border border-line bg-surface-card overflow-hidden">
+				<div className="relative p-6 border border-line bg-surface-card overflow-hidden">
 					<PreviewCollageAccent index={activeIndex} />
 
 					<div className="relative z-10 space-y-5">
-						<div className="flex items-center justify-between gap-3">
+						<div className="flex flex-wrap items-center gap-2 text-xs">
 							<span className="type-eyebrow text-ink-muted">{activeProject.company}</span>
-							<span className="text-xs text-ink-muted">{activeProject.role}</span>
+							<SlashDivider className="type-eyebrow text-xs" />
+							<span className="text-ink-muted font-light">{activeProject.role}</span>
 						</div>
 
 						{activeProject.coverImage ? (
-							<div className="relative aspect-[16/10] w-full rounded-[2px] overflow-hidden border border-line bg-surface">
+							<div className="relative aspect-[16/10] w-full overflow-hidden border border-line bg-surface">
 								<Image
 									key={activeProject.handle}
 									alt={activeProject.coverImage.alt || activeProject.title.short.text}
@@ -128,10 +128,10 @@ export default function FlagshipWorkList({ projects }: FlagshipWorkListProps) {
 								/>
 							</div>
 						) : (
-							<div className="relative p-5 rounded-[2px] border border-line bg-surface space-y-4">
-								<span className="inline-block px-2 py-0.5 rounded-[2px] text-[11px] font-medium border border-accent/30 bg-accent-soft text-accent">
+							<div className="relative p-5 border border-line bg-surface space-y-4">
+								<Badge variant={activeProject.status === 'coming-soon' ? 'orange' : 'accent'}>
 									{activeProject.status === 'coming-soon' ? 'Case Study In Progress' : 'NDA Protected'}
-								</span>
+								</Badge>
 								{activeProject.chapters?.length ? (
 									<ul className="space-y-2.5">
 										{activeProject.chapters.map((chapter, i) => (
@@ -156,7 +156,7 @@ export default function FlagshipWorkList({ projects }: FlagshipWorkListProps) {
 							{activeProject.tags.slice(0, 4).map((tag) => (
 								<span
 									key={tag}
-									className="text-[11px] px-2 py-0.5 rounded-[2px] bg-surface-alt border border-line text-ink-muted"
+									className="text-[11px] px-2 py-0.5 bg-surface-alt border border-line text-ink-muted"
 								>
 									{tag}
 								</span>
