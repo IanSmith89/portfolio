@@ -21,13 +21,13 @@ export default function Switch({ id, label, onChange, ...rest }: SwitchProps) {
 				{...rest}
 				type="checkbox"
 				id={id}
-				className="relative w-11 h-6 py-0.5 border-0 text-transparent rounded-full cursor-pointer pl-1 dark:pl-[7px] bg-black/10 dark:checked:bg-white/40 dark:checked:bg-none dark:checked:hover:bg-white/40
-                
-                focus:ring-transparent focus:ring-offset-transparent
-                
-                focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-indigo dark:focus-visible:ring-teal focus-visible:ring-offset-0 focus-visible:ring-offset-transparent 
-                
-                before:inline-block before:w-4 before:h-4 before:bg-orange before:translate-x-0 dark:before:translate-x-full before:rounded-full before:transform before:transition before:ease-in-out before:duration-200 dark:before:bg-yellow hover:before:bg-orange-500 dark:hover:before:bg-yellow/90"
+				className="appearance-none relative block w-9 h-5 p-0 m-0 border border-line-strong rounded-full cursor-pointer bg-surface-alt checked:bg-surface-alt checked:bg-none hover:border-accent transition-colors
+
+                focus:ring-0 focus:ring-transparent focus:ring-offset-0
+
+                focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface
+
+                before:content-[''] before:absolute before:top-1/2 before:-translate-y-1/2 before:left-[2px] before:w-3.5 before:h-3.5 before:rounded-full before:bg-ink before:transition-transform before:duration-200 before:ease-in-out dark:before:translate-x-[16px] hover:before:bg-accent"
 				onChange={onChange}
 				onKeyDown={handleKeyDown}
 			/>

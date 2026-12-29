@@ -20,15 +20,15 @@ export default function DarkModeSwitch() {
 	)
 
 	return (
-		<div className="flex items-center gap-2">
-			<SunIcon className="fill-orange dark:fill-white dark:opacity-20" />
+		<div className="flex items-center gap-1.5">
+			<SunIcon className="fill-ink dark:fill-ink-muted dark:opacity-50 transition-colors" width={15} />
 			<Switch
 				checked={isDarkMode}
 				id="dark-mode-switch"
 				label={`Switch to ${isDarkMode ? 'light' : 'dark'} mode`}
 				onChange={handleChange}
 			/>
-			<MoonIcon className="fill-black opacity-20 dark:fill-yellow dark:opacity-100" />
+			<MoonIcon className="fill-ink-muted opacity-50 dark:fill-accent dark:opacity-100 transition-colors" width={15} />
 		</div>
 	)
 }

@@ -8,24 +8,55 @@ export enum ENVIRONMENT {
 
 export const IS_PROD = process.env.VERCEL_ENV === ENVIRONMENT.production
 
-export const NAV_ROUTES = [
+export const RESUME_PDF_URL = '/resume.pdf'
+export const RESUME_GDRIVE_URL = 'https://drive.google.com/file/d/1LKmlhusey6vC3NRcg_3iTnJ5NARl46lv/view'
+
+export type NavRoute = {
+	href: string
+	title: string
+	external?: boolean
+}
+
+export const NAV_ROUTES: NavRoute[] = [
 	{
-		href: '/#featured-projects',
+		href: '/',
+		title: 'Home',
+	},
+	{
+		href: '/projects',
 		title: 'Work',
 	},
 	{
-		href: '/#about-me',
-		title: 'About',
+		href: '/process',
+		title: 'Process',
 	},
 	{
-		href: '/#resume',
-		title: 'Résumé',
+		href: '/about',
+		title: 'About Me',
 	},
 	{
-		href: '/#contact',
-		title: 'Contact',
+		href: '/resume',
+		title: 'Resume',
 	},
 ]
+
+export const SOCIAL_LINKS = [
+	{
+		label: 'LinkedIn',
+		href: 'https://www.linkedin.com/in/ian-smith',
+		display: 'linkedin.com/in/ian-smith',
+	},
+	{
+		label: 'GitHub',
+		href: 'https://github.com/IanSmith89',
+		display: 'github.com/IanSmith89',
+	},
+	{
+		label: 'Email',
+		href: 'mailto:iansmith1026@gmail.com',
+		display: 'iansmith1026@gmail.com',
+	},
+] as const
 
 export const WEB_FORM_KEY = '5602ac20-bcd3-48da-bd9e-51ddde3b01df'
 
@@ -36,14 +67,23 @@ export const ORIGIN = IS_PROD
 	: `${process.env.VERCEL_ENV === 'preview' ? 'https://' : 'http://'}${process.env.VERCEL_URL || 'localhost:3000'}`
 
 const description =
-	"Welcome to the portfolio site for Ian J. Smith, a human-centered software engineer, creative technologist, and UX designer. Explore a diverse showcase of projects highlighting Ian's contributions to design and development."
-export const DEFAULT_TITLE = 'Ian J. Smith - Software Engineer & UX Designer'
+	'Portfolio of Ian J. Smith, Staff Frontend and Design Engineer. Case studies spanning design systems, interactive web interfaces, accessibility, and frontend architecture.'
+export const DEFAULT_TITLE = 'Ian J. Smith | Staff Frontend & Design Engineer'
 
 export const METADATA: Metadata = {
 	category: 'technology',
 	creator: 'Ian J. Smith',
 	description,
-	keywords: ['Portfolio', 'Software', 'Engineering', 'Development', 'UX', 'Design', 'Frontend'],
+	keywords: [
+		'Portfolio',
+		'Staff Frontend Engineer',
+		'Design Engineer',
+		'Design Systems',
+		'UX Engineering',
+		'React',
+		'Next.js',
+		'TypeScript',
+	],
 	metadataBase: new URL(ORIGIN),
 	openGraph: {
 		description,

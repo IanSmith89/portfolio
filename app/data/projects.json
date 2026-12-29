@@ -1,5 +1,344 @@
 [
 	{
+		"handle": "magicschool-ai",
+		"tier": "flagship",
+		"status": "coming-soon",
+		"company": "MagicSchool AI",
+		"role": "Staff Software Engineer",
+		"year": "2025 - Present",
+		"tags": [
+			"Design Systems",
+			"Rich Text Editor",
+			"Dark Mode",
+			"React",
+			"TypeScript"
+		],
+		"title": {
+			"short": {
+				"text": "MagicSchool AI",
+				"subtitle": "Editor, Dark Mode & Component Library"
+			},
+			"long": {
+				"text": "MagicSchool AI",
+				"subtitle": "Scaling AI Product Craft for Millions of Educators"
+			}
+		},
+		"description": "Leading frontend architecture and design engineering across core educator workflows, including a collaborative document editor, a full dark mode UI revamp, and a shared component library.",
+		"chapters": [
+			{
+				"id": "document-worksheet-editor",
+				"title": "Document & Worksheet Editor",
+				"summary": "Building a responsive, educator-friendly rich document and worksheet editing experience designed for fast AI-assisted classroom prep."
+			},
+			{
+				"id": "dark-mode-ui-revamp",
+				"title": "Dark Mode UI Revamp",
+				"summary": "Architecting semantic color tokens and surface hierarchy to ship a cohesive dark mode across complex AI tools without sacrificing contrast."
+			},
+			{
+				"id": "component-library",
+				"title": "Component Library",
+				"summary": "Establishing accessible, composable UI primitives and governance patterns to align product design and engineering velocity."
+			}
+		],
+		"sections": []
+	},
+	{
+		"title": {
+			"long": {
+				"text": "Transforming HR at Starbucks",
+				"subtitle": "Building a Component Library for Efficient Development"
+			},
+			"short": {
+				"text": "Starbucks",
+				"subtitle": "Component Library & Internal Apps"
+			}
+		},
+		"backgroundImage": "/coffee.jpg",
+		"coverImage": {
+			"src": "/starbucks-cover.png",
+			"width": 1600,
+			"height": 900
+		},
+		"description": "Developing a design system and component library for internal Starbucks applications",
+		"handle": "starbucks",
+		"sections": [
+			{
+				"background": "light",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "two-column",
+						"content": {
+							"col1": [
+								{
+									"type": "text",
+									"title": "Project Overview",
+									"content": [
+										"In my time as a software engineer at Starbucks, I led the development of a data-driven component library for internal applications in the Business Intelligence & Data Services organization. The objective was to standardize UI components, improve consistency across platforms, and empower development teams to build efficient, user-friendly internal tools."
+									]
+								},
+								{
+									"type": "text",
+									"title": "My Role",
+									"content": [
+										"As a **senior application developer** and the project lead, I was responsible for the entire lifecycle of the component library, from design conceptualization to implementation, maintaining documentation, and collaborating closely with other design and development teams and internal Starbucks business stakeholders."
+									]
+								}
+							],
+							"col2": [
+								{
+									"type": "unordered-list",
+									"title": "Objectives",
+									"content": [
+										"**Consistency Across Apps:** Establish a unified visual language and design system for internal applications used in HR, finance, and business operations.",
+										"**Efficiency & Reusability:** Create reusable components to streamline the development process and reduce redundant code across teams.",
+										"**Ease of Maintenance:** Develop and release the project as a standalone library that can be easily integrated and updated by multiple contributors."
+									]
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"background": "dark",
+				"type": "container",
+				"center": true,
+				"blocks": [
+					{
+						"type": "ordered-list",
+						"title": "Challenges",
+						"content": [
+							"**Organizational Inconsistency:** Many of the teams in our organization worked with similar technology stacks but developed apps with various approaches that lacked visual consistency, leading to a disjointed user experience.",
+							"**Code Redundancy:** Similar frontend code was being developed and deployed independently by different teams, and most of the frontend code was not regularly maintained.",
+							"**Personnel Fragmentation:** Development teams were somewhat fragmented and siloed in their day-to-day work and areas of expertise."
+						]
+					}
+				]
+			},
+			{
+				"type": "header",
+				"title": "Solution"
+			},
+			{
+				"background": "light",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "text-image",
+						"title": "Key Contributions",
+						"content": [
+							{
+								"text": [
+									"**Integrated Styles & Design Language**",
+									"I worked closely with other design and development teams to ensure that the component syntax and core colors, styles, and typography aligned with any existing conventions.",
+									"I also met regularly and presented to the brand design teams to ensure our component library followed the already established [Starbucks Creative Expression](https://creative.starbucks.com/) guidelines."
+								],
+								"image": {
+									"alt": "Starbucks Creative Expression screenshots",
+									"src": {
+										"light": "/starbucks-brand.png"
+									},
+									"width": 2160,
+									"height": 1620
+								}
+							},
+							{
+								"text": [
+									"**Reusable Components**",
+									"I established a core set of the most common user interface components that built off of some of the existing frontend standards in our organization plus a suite of components borrowed the MUI component library.",
+									"I introduced a number of new components including calendars, datepickers, tables, and navigation variations that weren't previously standardized across existing internal applications."
+								],
+								"image": {
+									"alt": "Starbucks component library screenshots",
+									"src": {
+										"light": "/starbucks-components.png"
+									},
+									"width": 2160,
+									"height": 1620
+								}
+							},
+							{
+								"text": [
+									"**Release & Integration**",
+									"I successfully deployed and made regular updates to the component library and installed and used it in a number of internal applications used for reporting, financial tracking, resource management, and business operations.",
+									"The component library was initially used by a handful of teams before gaining wide adoption across a number of teams and apps.",
+									"Note: screenshots are approximations of final application designs."
+								],
+								"image": {
+									"alt": "Starbucks component app screenshots",
+									"src": {
+										"light": "/starbucks-apps.png"
+									},
+									"width": 2160,
+									"height": 1620
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"background": "light",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "image-blocks",
+						"title": "Technology Highlights",
+						"content": [
+							{
+								"href": "https://react.dev",
+								"image": {
+									"alt": "React logo",
+									"src": {
+										"light": "/react_light.png"
+									},
+									"width": 720,
+									"height": 405
+								},
+								"title": "Trusted Framework",
+								"text": "Along with most of the rest of the frontend teams in our organization, we built our component library to be compatible with the component-based React framework"
+							},
+							{
+								"href": "https://mui.com",
+								"image": {
+									"alt": "MUI logo",
+									"src": {
+										"light": "/mui_light.png",
+										"dark": "/mui_dark.png"
+									},
+									"width": 720,
+									"height": 405
+								},
+								"title": "Tried & Tested Components",
+								"text": "We relied on a lot of the functionality provided by MUI to reduce overall dev time and decision-making around naming conventions and some software architecture"
+							},
+							{
+								"href": "https://storybook.js.org/",
+								"image": {
+									"alt": "Storybook logo",
+									"src": {
+										"light": "/storybook_light.png",
+										"dark": "/storybook_dark.png"
+									},
+									"width": 720,
+									"height": 405
+								},
+								"title": "Effortless UI Development",
+								"text": "Storybook provided the team a powerful platform for documenting functionality and behavior of the components while also serving as a dedicated environment for testing and development"
+							},
+							{
+								"href": "https://www.figma.com",
+								"image": {
+									"alt": "Figma logo",
+									"src": {
+										"light": "/figma_light.png",
+										"dark": "/figma_dark.png"
+									},
+									"width": 720,
+									"height": 405
+								},
+								"title": "Consistent Design Assets",
+								"text": "All components were designed and maintained in Figma to ensure that every one relied on the same on-brand design assets and was easily updated when changes were required"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "header",
+				"title": "Results & Impact"
+			},
+			{
+				"background": "light",
+				"type": "container",
+				"center": true,
+				"blocks": [
+					{
+						"type": "unordered-list",
+						"title": "Metrics",
+						"content": [
+							"**User Adoption:** Positive feedback from business stakeholders and other engineering teams resulted in a swift adoption of the new component library.",
+							"**Duplicated Code Reduction:** The library included 40+ new reusable components and was integrated into 15+ internal applications.",
+							"**Developer Efficiency:** The release of the component library introduced new resources and a shared mode of working for 4+ engineering teams within our organization."
+						]
+					},
+					{
+						"type": "text",
+						"title": "Impact",
+						"content": [
+							"The implementation of the component library resulted in a more streamlined, consistent, and user-friendly approach to application development within the Business Intelligence & Data Services organization.",
+							"Users of the applications that installed the library were impressed with the sleek look and feel and appreciated the improvements to overall user experience."
+						]
+					}
+				]
+			},
+			{
+				"background": "dark",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "two-column",
+						"content": {
+							"col1": [
+								{
+									"type": "text",
+									"title": "Reflection",
+									"content": [
+										"The creation of this component library for internal apps at Starbucks was a transformative project for me that showcased the impact of standardization and data-driven design on user experience and development efficiency. As the project lead, this experience reinforced my commitment to creating solutions that bridge the gap between design, development, and user needs."
+									]
+								}
+							],
+							"col2": [
+								{
+									"type": "unordered-list",
+									"title": "Lessons Learned",
+									"content": [
+										"**Navigating Large Enterprise:** This project provided a great understanding of the scope of working with multiple engineering teams and internal users in a global enterprise",
+										"**Collaboration Takes You Places:** Working with a number of other design and development teams showed me the power of collaborating with others",
+										"**Stand on the Shoulders of Giants:** Relying on proven existing technologies is a great way to move fast and prevent yourself from reinventing the wheel unnecessarily"
+									]
+								},
+								{
+									"type": "text",
+									"title": "Future Recommendations",
+									"content": [
+										"For future projects, I recommend ongoing collaboration and feedback with end-users to adapt the component library to evolving needs. It would also be a good exercise to think outside of the box after initial components have been developed to identify opportunities for other reusable code to include in a library."
+									]
+								}
+							]
+						}
+					}
+				]
+			}
+		],
+		"tier": "flagship",
+		"status": "published",
+		"company": "Starbucks",
+		"role": "Senior Application Developer",
+		"year": "2019 - 2022",
+		"tags": [
+			"Design Systems",
+			"Component Library",
+			"React",
+			"Storybook",
+			"Internal Tools"
+		],
+		"chapters": [
+			{
+				"id": "design-system",
+				"title": "Design System (Starbucks + Valtech)",
+				"summary": "Partnering across Starbucks and Valtech to create a token-driven component library and Storybook documentation for enterprise HR teams."
+			},
+			{
+				"id": "self-service-data-portal",
+				"title": "Internal Self-Service Data Portal",
+				"summary": "Shipping internal self-service web applications powered by the shared component library to streamline complex partner data workflows."
+			}
+		]
+	},
+	{
 		"title": {
 			"long": {
 				"text": "Rebranding TPC",
@@ -314,277 +653,18 @@
 		"website": {
 			"href": "https://www.theproscloset.com",
 			"text": "Visit theproscloset.com"
-		}
-	},
-	{
-		"title": {
-			"long": {
-				"text": "Transforming HR at Starbucks",
-				"subtitle": "Building a Component Library for Efficient Development"
-			},
-			"short": {
-				"text": "Starbucks",
-				"subtitle": "Component Library & Internal Apps"
-			}
 		},
-		"backgroundImage": "/coffee.jpg",
-		"coverImage": {
-			"src": "/starbucks-cover.png",
-			"width": 1600,
-			"height": 900
-		},
-		"description": "Developing a design system and component library for internal Starbucks applications",
-		"handle": "starbucks-s4-apps",
-		"sections": [
-			{
-				"background": "light",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "two-column",
-						"content": {
-							"col1": [
-								{
-									"type": "text",
-									"title": "Project Overview",
-									"content": [
-										"In my time as a software engineer at Starbucks, I led the development of a data-driven component library for internal applications in the Business Intelligence & Data Services organization. The objective was to standardize UI components, improve consistency across platforms, and empower development teams to build efficient, user-friendly internal tools."
-									]
-								},
-								{
-									"type": "text",
-									"title": "My Role",
-									"content": [
-										"As a **senior application developer** and the project lead, I was responsible for the entire lifecycle of the component library, from design conceptualization to implementation, maintaining documentation, and collaborating closely with other design and development teams and internal Starbucks business stakeholders."
-									]
-								}
-							],
-							"col2": [
-								{
-									"type": "unordered-list",
-									"title": "Objectives",
-									"content": [
-										"**Consistency Across Apps:** Establish a unified visual language and design system for internal applications used in HR, finance, and business operations.",
-										"**Efficiency & Reusability:** Create reusable components to streamline the development process and reduce redundant code across teams.",
-										"**Ease of Maintenance:** Develop and release the project as a standalone library that can be easily integrated and updated by multiple contributors."
-									]
-								}
-							]
-						}
-					}
-				]
-			},
-			{
-				"background": "dark",
-				"type": "container",
-				"center": true,
-				"blocks": [
-					{
-						"type": "ordered-list",
-						"title": "Challenges",
-						"content": [
-							"**Organizational Inconsistency:** Many of the teams in our organization worked with similar technology stacks but developed apps with various approaches that lacked visual consistency, leading to a disjointed user experience.",
-							"**Code Redundancy:** Similar frontend code was being developed and deployed independently by different teams, and most of the frontend code was not regularly maintained.",
-							"**Personnel Fragmentation:** Development teams were somewhat fragmented and siloed in their day-to-day work and areas of expertise."
-						]
-					}
-				]
-			},
-			{
-				"type": "header",
-				"title": "Solution"
-			},
-			{
-				"background": "light",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "text-image",
-						"title": "Key Contributions",
-						"content": [
-							{
-								"text": [
-									"**Integrated Styles & Design Language**",
-									"I worked closely with other design and development teams to ensure that the component syntax and core colors, styles, and typography aligned with any existing conventions.",
-									"I also met regularly and presented to the brand design teams to ensure our component library followed the already established [Starbucks Creative Expression](https://creative.starbucks.com/) guidelines."
-								],
-								"image": {
-									"alt": "Starbucks Creative Expression screenshots",
-									"src": {
-										"light": "/starbucks-brand.png"
-									},
-									"width": 2160,
-									"height": 1620
-								}
-							},
-							{
-								"text": [
-									"**Reusable Components**",
-									"I established a core set of the most common user interface components that built off of some of the existing frontend standards in our organization plus a suite of components borrowed the MUI component library.",
-									"I introduced a number of new components including calendars, datepickers, tables, and navigation variations that weren't previously standardized across existing internal applications."
-								],
-								"image": {
-									"alt": "Starbucks component library screenshots",
-									"src": {
-										"light": "/starbucks-components.png"
-									},
-									"width": 2160,
-									"height": 1620
-								}
-							},
-							{
-								"text": [
-									"**Release & Integration**",
-									"I successfully deployed and made regular updates to the component library and installed and used it in a number of internal applications used for reporting, financial tracking, resource management, and business operations.",
-									"The component library was initially used by a handful of teams before gaining wide adoption across a number of teams and apps.",
-									"Note: screenshots are approximations of final application designs."
-								],
-								"image": {
-									"alt": "Starbucks component app screenshots",
-									"src": {
-										"light": "/starbucks-apps.png"
-									},
-									"width": 2160,
-									"height": 1620
-								}
-							}
-						]
-					}
-				]
-			},
-			{
-				"background": "light",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "image-blocks",
-						"title": "Technology Highlights",
-						"content": [
-							{
-								"href": "https://react.dev",
-								"image": {
-									"alt": "React logo",
-									"src": {
-										"light": "/react_light.png"
-									},
-									"width": 720,
-									"height": 405
-								},
-								"title": "Trusted Framework",
-								"text": "Along with most of the rest of the frontend teams in our organization, we built our component library to be compatible with the component-based React framework"
-							},
-							{
-								"href": "https://mui.com",
-								"image": {
-									"alt": "MUI logo",
-									"src": {
-										"light": "/mui_light.png",
-										"dark": "/mui_dark.png"
-									},
-									"width": 720,
-									"height": 405
-								},
-								"title": "Tried & Tested Components",
-								"text": "We relied on a lot of the functionality provided by MUI to reduce overall dev time and decision-making around naming conventions and some software architecture"
-							},
-							{
-								"href": "https://storybook.js.org/",
-								"image": {
-									"alt": "Storybook logo",
-									"src": {
-										"light": "/storybook_light.png",
-										"dark": "/storybook_dark.png"
-									},
-									"width": 720,
-									"height": 405
-								},
-								"title": "Effortless UI Development",
-								"text": "Storybook provided the team a powerful platform for documenting functionality and behavior of the components while also serving as a dedicated environment for testing and development"
-							},
-							{
-								"href": "https://www.figma.com",
-								"image": {
-									"alt": "Figma logo",
-									"src": {
-										"light": "/figma_light.png",
-										"dark": "/figma_dark.png"
-									},
-									"width": 720,
-									"height": 405
-								},
-								"title": "Consistent Design Assets",
-								"text": "All components were designed and maintained in Figma to ensure that every one relied on the same on-brand design assets and was easily updated when changes were required"
-							}
-						]
-					}
-				]
-			},
-			{
-				"type": "header",
-				"title": "Results & Impact"
-			},
-			{
-				"background": "light",
-				"type": "container",
-				"center": true,
-				"blocks": [
-					{
-						"type": "unordered-list",
-						"title": "Metrics",
-						"content": [
-							"**User Adoption:** Positive feedback from business stakeholders and other engineering teams resulted in a swift adoption of the new component library.",
-							"**Duplicated Code Reduction:** The library included 40+ new reusable components and was integrated into 15+ internal applications.",
-							"**Developer Efficiency:** The release of the component library introduced new resources and a shared mode of working for 4+ engineering teams within our organization."
-						]
-					},
-					{
-						"type": "text",
-						"title": "Impact",
-						"content": [
-							"The implementation of the component library resulted in a more streamlined, consistent, and user-friendly approach to application development within the Business Intelligence & Data Services organization.",
-							"Users of the applications that installed the library were impressed with the sleek look and feel and appreciated the improvements to overall user experience."
-						]
-					}
-				]
-			},
-			{
-				"background": "dark",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "two-column",
-						"content": {
-							"col1": [
-								{
-									"type": "text",
-									"title": "Reflection",
-									"content": [
-										"The creation of this component library for internal apps at Starbucks was a transformative project for me that showcased the impact of standardization and data-driven design on user experience and development efficiency. As the project lead, this experience reinforced my commitment to creating solutions that bridge the gap between design, development, and user needs."
-									]
-								}
-							],
-							"col2": [
-								{
-									"type": "unordered-list",
-									"title": "Lessons Learned",
-									"content": [
-										"**Navigating Large Enterprise:** This project provided a great understanding of the scope of working with multiple engineering teams and internal users in a global enterprise",
-										"**Collaboration Takes You Places:** Working with a number of other design and development teams showed me the power of collaborating with others",
-										"**Stand on the Shoulders of Giants:** Relying on proven existing technologies is a great way to move fast and prevent yourself from reinventing the wheel unnecessarily"
-									]
-								},
-								{
-									"type": "text",
-									"title": "Future Recommendations",
-									"content": [
-										"For future projects, I recommend ongoing collaboration and feedback with end-users to adapt the component library to evolving needs. It would also be a good exercise to think outside of the box after initial components have been developed to identify opportunities for other reusable code to include in a library."
-									]
-								}
-							]
-						}
-					}
-				]
-			}
+		"tier": "flagship",
+		"status": "published",
+		"company": "The Pro's Closet",
+		"role": "Senior Frontend Engineer & Engineering Manager",
+		"year": "2022 - 2023",
+		"tags": [
+			"E-Commerce",
+			"Rebrand",
+			"Next.js",
+			"Shopify",
+			"Engineering Leadership"
 		]
 	},
 	{
@@ -846,7 +926,72 @@
 		"website": {
 			"href": "https://vaccinelocator.doh.wa.gov",
 			"text": "Visit Vaccinate WA"
-		}
+		},
+		"tier": "flagship",
+		"status": "published",
+		"company": "WA Department of Health",
+		"role": "Senior Application Developer",
+		"year": "2021",
+		"tags": [
+			"Public Infrastructure",
+			"Accessibility",
+			"i18n",
+			"High Traffic",
+			"React"
+		]
+	},
+	{
+		"handle": "boeing-collinear",
+		"tier": "secondary",
+		"status": "nda",
+		"company": "Collinear Group / Boeing",
+		"role": "UX Engineer",
+		"year": "2018 - 2019",
+		"tags": [
+			"Flight-Test Systems",
+			"Enterprise UX",
+			"Data Visualization",
+			"NDA"
+		],
+		"title": {
+			"short": {
+				"text": "Boeing / Collinear",
+				"subtitle": "Flight-Test Systems UX"
+			},
+			"long": {
+				"text": "Boeing / Collinear",
+				"subtitle": "Flight-Test Systems UX & Engineering"
+			}
+		},
+		"description": "Designing and engineering data-dense flight-test workflows and mission-critical interfaces for aerospace engineering teams under NDA.",
+		"sections": []
+	},
+	{
+		"handle": "microsoft-xcloud",
+		"tier": "secondary",
+		"status": "nda",
+		"company": "Microsoft",
+		"role": "UX Engineer (Contract)",
+		"year": "2019",
+		"tags": [
+			"Cloud Gaming",
+			"Mobile UI",
+			"60fps Animation",
+			"Prototyping",
+			"NDA"
+		],
+		"title": {
+			"short": {
+				"text": "Microsoft xCloud",
+				"subtitle": "Cloud Gaming Mobile UI"
+			},
+			"long": {
+				"text": "Microsoft xCloud",
+				"subtitle": "Cloud Gaming Mobile Interface & 60fps Motion"
+			}
+		},
+		"description": "Prototyping and engineering responsive mobile cloud gaming interfaces and 60fps interaction patterns for Xbox Cloud Gaming under NDA.",
+		"sections": []
 	},
 	{
 		"title": {
@@ -1116,6 +1261,238 @@
 					}
 				]
 			}
+		],
+		"tier": "secondary",
+		"status": "published",
+		"company": "High Seas / Paragon Real Estate",
+		"role": "Software Developer",
+		"year": "2016 - 2018",
+		"tags": [
+			"Luxury Real Estate",
+			"Motion",
+			"Interactive Maps",
+			"Frontend"
+		]
+	},
+	{
+		"title": {
+			"long": {
+				"text": "Empowering Efficiency",
+				"subtitle": "Custom Property Management Software"
+			},
+			"short": {
+				"text": "DASH",
+				"subtitle": "Property Management System"
+			}
+		},
+		"backgroundImage": "/houses.jpg",
+		"coverImage": {
+			"src": "/dash-cover.png",
+			"width": 1600,
+			"height": 900
+		},
+		"description": "Centralizing data maintenance and property management into a custom self-service platform",
+		"handle": "paragon-property-management",
+		"sections": [
+			{
+				"background": "light",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "two-column",
+						"content": {
+							"col1": [
+								{
+									"type": "text",
+									"title": "Project Overview",
+									"content": [
+										"As a software engineer at High Seas Consulting, I collaborated on developing custom internal property management software for Paragon Real Estate Group, a leading Bay Area real estate company. The primary goal was to create a centralized self-service platform for managing inventory, property data, and streamlining internal processes."
+									]
+								},
+								{
+									"type": "text",
+									"title": "My Role",
+									"content": [
+										"As a **frontend developer** on this project, I was responsible for software architecture decisions, development of custom interfaces and components, and collaborating closely with our design team and various departments within Paragon to understand their specific needs."
+									]
+								}
+							],
+							"col2": [
+								{
+									"type": "unordered-list",
+									"title": "Objectives",
+									"content": [
+										"**Efficient Inventory Management:** Develop a system to track and manage real estate assets, including properties, equipment, and marketing materials.",
+										"**Data Centralization:** Create a centralized repository for property data, ensuring consistency and accessibility for all team members.",
+										"**Personalization:** Streamline internal workflows tailored to individual roles and user groups by automating routine tasks related to inventory and data management."
+									]
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"background": "dark",
+				"type": "container",
+				"center": true,
+				"blocks": [
+					{
+						"type": "ordered-list",
+						"title": "Challenges",
+						"content": [
+							"**Starting From Scratch:** Existing tools for inventory and data management were fragmented, leading to inefficiencies and data inconsistencies.",
+							"**Disparate Systems:** Many tasks, such as updating property information and managing marketing materials, were manual, time-consuming, and lacked a cohesive single platform to complete all tasks.",
+							"**Unreliable Data Accessibility:** The lack of a centralized system made it challenging for team members to access up-to-date information promptly."
+						]
+					}
+				]
+			},
+			{
+				"type": "header",
+				"title": "Solution"
+			},
+			{
+				"background": "light",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "text-image",
+						"title": "Key Contributions",
+						"content": [
+							{
+								"text": [
+									"**Branded Component Library**",
+									"I contributed to and maintained a reusable component library that incorporated with the Paragon brand as well as handling all client-side validation and data sanitation.",
+									"Many of the processes and features required heavy form-based data entry, so our library consisted of components useful in forms plus others tailored to common real estate functions."
+								],
+								"image": {
+									"alt": "DASH component screenshots",
+									"src": {
+										"light": "/dash-components.png"
+									},
+									"width": 2160,
+									"height": 1620
+								}
+							},
+							{
+								"text": [
+									"**Easy Data Maintenance**",
+									"Editing property, agent, location, and geographic data was a daily occurrence for DASH users, so we implemented an \"Edit Mode\" that was succinct and easy to use."
+								],
+								"image": {
+									"alt": "DASH edit screenshots",
+									"src": {
+										"light": "/dash-edit.png"
+									},
+									"width": 2160,
+									"height": 1620
+								}
+							}
+						]
+					},
+					{
+						"type": "image-blocks",
+						"title": "Technology Highlights",
+						"content": [
+							{
+								"href": "https://react.dev",
+								"image": {
+									"alt": "React logo",
+									"src": {
+										"light": "/react_light.png"
+									},
+									"width": 720,
+									"height": 405
+								},
+								"title": "Powerful JavaScript Framework",
+								"text": "The entirety of the Paragon DASH tool was built using the React framework, useful for its reusable components and widespread adoption"
+							},
+							{
+								"href": "https://mobx.js.org",
+								"image": {
+									"alt": "Mobx logo",
+									"src": {
+										"light": "/mobx_light.png",
+										"dark": "/mobx_dark.png"
+									},
+									"width": 720,
+									"height": 405
+								},
+								"title": "Simple State Management",
+								"text": "The team chose Mobx for our state management for its concise syntax and integration with React"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "header",
+				"title": "Results & Impact"
+			},
+			{
+				"background": "light",
+				"type": "container",
+				"center": true,
+				"blocks": [
+					{
+						"type": "text",
+						"title": "Impact",
+						"content": [
+							"The custom property management system successfully transformed internal processes at Paragon, fostering greater efficiency, collaboration, and accuracy in managing inventory, property, and agent data."
+						]
+					}
+				]
+			},
+			{
+				"background": "dark",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "two-column",
+						"content": {
+							"col1": [
+								{
+									"type": "text",
+									"title": "Reflection",
+									"content": [
+										"Developing the custom internal dashboard for Paragon was a rewarding experience that showcased the transformative impact of technology on optimizing internal processes within a real estate company. As a contributing developer, this project allowed me to leverage my technical expertise to address real-world challenges and contribute to the efficiency and success of Paragon.",
+										"I enjoyed the challenge of creating interfaces for an industry I was unfamiliar with at the time, and the lessons learned through working on a team benefitted my personal and professional development."
+									]
+								}
+							],
+							"col2": [
+								{
+									"type": "unordered-list",
+									"title": "Lessons Learned",
+									"content": [
+										"**Communicate With Stakeholders:** Communicating often with stakeholders will result in a better product and user experience",
+										"**Know Your Data:** Becoming intimately familiar with all aspects of data, even as a frontend engineer will make your job easier and your code cleaner"
+									]
+								},
+								{
+									"type": "text",
+									"title": "Future Recommendations",
+									"content": [
+										"For future enhancements, I recommend exploring more consistent user testing to gain insight earlier in the design and development process."
+									]
+								}
+							]
+						}
+					}
+				]
+			}
+		],
+		"tier": "secondary",
+		"status": "published",
+		"company": "High Seas / DASH",
+		"role": "Software Developer",
+		"year": "2016 - 2018",
+		"tags": [
+			"Operational Dashboards",
+			"SaaS",
+			"Property Tech",
+			"React"
 		]
 	},
 	{
@@ -1331,446 +1708,18 @@
 					}
 				]
 			}
-		]
-	},
-	{
-		"title": {
-			"long": {
-				"text": "Empowering Efficiency",
-				"subtitle": "Custom Property Management Software"
-			},
-			"short": {
-				"text": "DASH",
-				"subtitle": "Property Management System"
-			}
-		},
-		"backgroundImage": "/houses.jpg",
-		"coverImage": {
-			"src": "/dash-cover.png",
-			"width": 1600,
-			"height": 900
-		},
-		"description": "Centralizing data maintenance and property management into a custom self-service platform",
-		"handle": "paragon-property-management",
-		"sections": [
-			{
-				"background": "light",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "two-column",
-						"content": {
-							"col1": [
-								{
-									"type": "text",
-									"title": "Project Overview",
-									"content": [
-										"As a software engineer at High Seas Consulting, I collaborated on developing custom internal property management software for Paragon Real Estate Group, a leading Bay Area real estate company. The primary goal was to create a centralized self-service platform for managing inventory, property data, and streamlining internal processes."
-									]
-								},
-								{
-									"type": "text",
-									"title": "My Role",
-									"content": [
-										"As a **frontend developer** on this project, I was responsible for software architecture decisions, development of custom interfaces and components, and collaborating closely with our design team and various departments within Paragon to understand their specific needs."
-									]
-								}
-							],
-							"col2": [
-								{
-									"type": "unordered-list",
-									"title": "Objectives",
-									"content": [
-										"**Efficient Inventory Management:** Develop a system to track and manage real estate assets, including properties, equipment, and marketing materials.",
-										"**Data Centralization:** Create a centralized repository for property data, ensuring consistency and accessibility for all team members.",
-										"**Personalization:** Streamline internal workflows tailored to individual roles and user groups by automating routine tasks related to inventory and data management."
-									]
-								}
-							]
-						}
-					}
-				]
-			},
-			{
-				"background": "dark",
-				"type": "container",
-				"center": true,
-				"blocks": [
-					{
-						"type": "ordered-list",
-						"title": "Challenges",
-						"content": [
-							"**Starting From Scratch:** Existing tools for inventory and data management were fragmented, leading to inefficiencies and data inconsistencies.",
-							"**Disparate Systems:** Many tasks, such as updating property information and managing marketing materials, were manual, time-consuming, and lacked a cohesive single platform to complete all tasks.",
-							"**Unreliable Data Accessibility:** The lack of a centralized system made it challenging for team members to access up-to-date information promptly."
-						]
-					}
-				]
-			},
-			{
-				"type": "header",
-				"title": "Solution"
-			},
-			{
-				"background": "light",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "text-image",
-						"title": "Key Contributions",
-						"content": [
-							{
-								"text": [
-									"**Branded Component Library**",
-									"I contributed to and maintained a reusable component library that incorporated with the Paragon brand as well as handling all client-side validation and data sanitation.",
-									"Many of the processes and features required heavy form-based data entry, so our library consisted of components useful in forms plus others tailored to common real estate functions."
-								],
-								"image": {
-									"alt": "DASH component screenshots",
-									"src": {
-										"light": "/dash-components.png"
-									},
-									"width": 2160,
-									"height": 1620
-								}
-							},
-							{
-								"text": [
-									"**Easy Data Maintenance**",
-									"Editing property, agent, location, and geographic data was a daily occurrence for DASH users, so we implemented an \"Edit Mode\" that was succinct and easy to use."
-								],
-								"image": {
-									"alt": "DASH edit screenshots",
-									"src": {
-										"light": "/dash-edit.png"
-									},
-									"width": 2160,
-									"height": 1620
-								}
-							}
-						]
-					},
-					{
-						"type": "image-blocks",
-						"title": "Technology Highlights",
-						"content": [
-							{
-								"href": "https://react.dev",
-								"image": {
-									"alt": "React logo",
-									"src": {
-										"light": "/react_light.png"
-									},
-									"width": 720,
-									"height": 405
-								},
-								"title": "Powerful JavaScript Framework",
-								"text": "The entirety of the Paragon DASH tool was built using the React framework, useful for its reusable components and widespread adoption"
-							},
-							{
-								"href": "https://mobx.js.org",
-								"image": {
-									"alt": "Mobx logo",
-									"src": {
-										"light": "/mobx_light.png",
-										"dark": "/mobx_dark.png"
-									},
-									"width": 720,
-									"height": 405
-								},
-								"title": "Simple State Management",
-								"text": "The team chose Mobx for our state management for its concise syntax and integration with React"
-							}
-						]
-					}
-				]
-			},
-			{
-				"type": "header",
-				"title": "Results & Impact"
-			},
-			{
-				"background": "light",
-				"type": "container",
-				"center": true,
-				"blocks": [
-					{
-						"type": "text",
-						"title": "Impact",
-						"content": [
-							"The custom property management system successfully transformed internal processes at Paragon, fostering greater efficiency, collaboration, and accuracy in managing inventory, property, and agent data."
-						]
-					}
-				]
-			},
-			{
-				"background": "dark",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "two-column",
-						"content": {
-							"col1": [
-								{
-									"type": "text",
-									"title": "Reflection",
-									"content": [
-										"Developing the custom internal dashboard for Paragon was a rewarding experience that showcased the transformative impact of technology on optimizing internal processes within a real estate company. As a contributing developer, this project allowed me to leverage my technical expertise to address real-world challenges and contribute to the efficiency and success of Paragon.",
-										"I enjoyed the challenge of creating interfaces for an industry I was unfamiliar with at the time, and the lessons learned through working on a team benefitted my personal and professional development."
-									]
-								}
-							],
-							"col2": [
-								{
-									"type": "unordered-list",
-									"title": "Lessons Learned",
-									"content": [
-										"**Communicate With Stakeholders:** Communicating often with stakeholders will result in a better product and user experience",
-										"**Know Your Data:** Becoming intimately familiar with all aspects of data, even as a frontend engineer will make your job easier and your code cleaner"
-									]
-								},
-								{
-									"type": "text",
-									"title": "Future Recommendations",
-									"content": [
-										"For future enhancements, I recommend exploring more consistent user testing to gain insight earlier in the design and development process."
-									]
-								}
-							]
-						}
-					}
-				]
-			}
-		]
-	},
-	{
-		"title": {
-			"long": {
-				"text": "Elevating Online Presence",
-				"subtitle": "Building a Dynamic Consulting Portfolio"
-			},
-			"short": {
-				"text": "High Seas",
-				"subtitle": "Consulting Portfolio Website"
-			}
-		},
-		"backgroundImage": "/sketchbook.jpg",
-		"coverImage": {
-			"src": "/highseas-cover.png",
-			"width": 1600,
-			"height": 900
-		},
-		"description": "Demonstrating company values and showcasing the projects of a Bay Area consulting company",
-		"handle": "high-seas-portfolio",
-		"sections": [
-			{
-				"background": "light",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "two-column",
-						"content": {
-							"col1": [
-								{
-									"type": "text",
-									"title": "Project Overview",
-									"content": [
-										"In my role as a frontend software engineer, I played a pivotal role in developing the portfolio website for High Seas Consulting. The objective was to create a modern, user-friendly website that not only showcased the company's expertise but also engaged clients and prospects through interactive elements and case studies."
-									]
-								},
-								{
-									"type": "text",
-									"title": "My Role",
-									"content": [
-										"As a key member of the **frontend development** team, my responsibilities included implementing aspects of the frontend, micro-interactions, and navigation of the portfolio website, and collaborating closely with the design team and owners at High Seas."
-									]
-								}
-							],
-							"col2": [
-								{
-									"type": "unordered-list",
-									"title": "Objectives",
-									"content": [
-										"**Dynamic Experience:** Develop a visually appealing and dynamic website to effectively showcase High Seas' range of consulting services and success stories.",
-										"**Marketability:** Enhance user engagement through interactive features, encouraging clients and prospects to explore the company's portfolio.",
-										"**Brand Consistency:** Ensure the website reflects the company's brand identity, values, and professionalism."
-									]
-								}
-							]
-						}
-					}
-				]
-			},
-			{
-				"background": "dark",
-				"type": "container",
-				"center": true,
-				"blocks": [
-					{
-						"type": "ordered-list",
-						"title": "Challenges",
-						"content": [
-							"**Outdated Website:** The existing website lacked modern design elements and interactivity, failing to effectively represent the company's innovative approach.",
-							"**Limited User Engagement:** Users were not spending much time on the website, and the bounce rate was higher than desired.",
-							"**Inconsistency:** The previous website did not consistently convey the brand's identity, causing a potential disconnect with clients."
-						]
-					}
-				]
-			},
-			{
-				"type": "header",
-				"title": "Solution"
-			},
-			{
-				"background": "light",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "text-image",
-						"title": "Key Contributions",
-						"content": [
-							{
-								"text": [
-									"**Subtle Micro-interactions**",
-									"I implemented subtle micro-interactions in the form of hover effects, animations, and transitions throughout the portfolio site.",
-									"Small details like this fit the design values and outlook of the design and engineering teams across the company."
-								],
-								"image": {
-									"alt": "High Seas interaction screenshots",
-									"src": {
-										"light": "/highseas-interactions.gif"
-									},
-									"width": 2160,
-									"height": 1620
-								}
-							},
-							{
-								"text": [
-									"**Dynamic Pages & Case Studies**",
-									"I contributed to the development of vibrant, dynamic pages for marketing and showcases of project case studies.",
-									"The design ethos of High Seas is a combination of cutting-edge tech with a talented eye for design, and the pages across the site demonstrate that well."
-								],
-								"image": {
-									"alt": "High Seas page screenshots",
-									"src": {
-										"light": "/highseas-pages.png"
-									},
-									"width": 2160,
-									"height": 1620
-								}
-							},
-							{
-								"text": [
-									"**Increased Brand Awareness**",
-									"The collaboration between designers, developers, and product team members resulted in a cohesive site that truly showcased the values and skill sets of High Seas."
-								],
-								"image": {
-									"alt": "High Seas landing screenshots",
-									"src": {
-										"light": "/highseas-landing.png"
-									},
-									"width": 2160,
-									"height": 1620
-								}
-							}
-						]
-					},
-					{
-						"type": "image-blocks",
-						"title": "Technology Highlights",
-						"content": [
-							{
-								"href": "https://react.dev",
-								"image": {
-									"alt": "React logo",
-									"src": {
-										"light": "/react_light.png"
-									},
-									"width": 720,
-									"height": 405
-								},
-								"title": "Powerful JavaScript Framework",
-								"text": "We chose to build the portfolio site using React because of its strengths with building dynamic user interfaces"
-							},
-							{
-								"href": "https://developer.mozilla.org/en-US/docs/Web/CSS",
-								"image": {
-									"alt": "CSS logo",
-									"src": {
-										"light": "/css_light.png",
-										"dark": "/css_dark.png"
-									},
-									"width": 720,
-									"height": 405
-								},
-								"title": "Meaningful Interactions",
-								"text": "All micro-interactions and animations were achieved with simple CSS rules, reducing bundle size and the need for unnecessary JavaScript"
-							}
-						]
-					}
-				]
-			},
-			{
-				"type": "header",
-				"title": "Results & Impact"
-			},
-			{
-				"background": "light",
-				"type": "container",
-				"center": true,
-				"blocks": [
-					{
-						"type": "text",
-						"title": "Impact",
-						"content": [
-							"The revamped portfolio website successfully reaffirmed High Seas as an innovative and dynamic consulting firm, leading to increased client inquiries and engagements.",
-							"The case studies successfully showcased their work while also demonstrating the strong design and development chops that their employees had to offer."
-						]
-					}
-				]
-			},
-			{
-				"background": "dark",
-				"type": "container",
-				"blocks": [
-					{
-						"type": "two-column",
-						"content": {
-							"col1": [
-								{
-									"type": "text",
-									"title": "Reflection",
-									"content": [
-										"Building the portfolio website for High Seas was a collaborative effort that showcased the transformative impact of a well-designed and interactive online presence. As a frontend developer, this project allowed me to leverage my technical expertise to create a website that not only met the project objectives while contributing to the company's success in the competitive consulting industry."
-									]
-								}
-							],
-							"col2": [
-								{
-									"type": "unordered-list",
-									"title": "Lessons Learned",
-									"content": [
-										"**Pixel-Pushing Provides Value:** Attention to detail provides a ton of value when it comes to projects related to highlighting marketable design sensibilities",
-										"**Subtle Interactions are Impactful:** Implementing many consistent, small interactions across a website have a large impact on the overall user experience"
-									]
-								},
-								{
-									"type": "text",
-									"title": "Future Recommendations",
-									"content": [
-										"For future enhancements, I recommend exploring opportunities for integrating analytics tools to gather deeper insights into user behavior on the website."
-									]
-								}
-							]
-						}
-					}
-				]
-			}
 		],
-		"website": {
-			"href": "https://highseas.com",
-			"text": "Visit highseas.com"
-		}
+		"tier": "secondary",
+		"status": "published",
+		"company": "High Seas / Astarte Biologics",
+		"role": "Software Developer",
+		"year": "2016 - 2018",
+		"tags": [
+			"Biotech",
+			"Inventory Systems",
+			"UX Architecture",
+			"Web App"
+		]
 	},
 	{
 		"title": {
@@ -2123,6 +2072,17 @@
 					}
 				]
 			}
+		],
+		"tier": "secondary",
+		"status": "published",
+		"company": "Mighty Vet",
+		"role": "UX Designer",
+		"year": "2018",
+		"tags": [
+			"Community Platform",
+			"Information Architecture",
+			"UX Research",
+			"Prototyping"
 		]
 	},
 	{
@@ -2433,6 +2393,256 @@
 					}
 				]
 			}
+		],
+		"tier": "secondary",
+		"status": "published",
+		"company": "WA State Parks",
+		"role": "UX Designer",
+		"year": "2018",
+		"tags": [
+			"Mobile UX",
+			"Booking Flows",
+			"Usability Testing",
+			"Prototyping"
+		]
+	},
+	{
+		"title": {
+			"long": {
+				"text": "Elevating Online Presence",
+				"subtitle": "Building a Dynamic Consulting Portfolio"
+			},
+			"short": {
+				"text": "High Seas",
+				"subtitle": "Consulting Portfolio Website"
+			}
+		},
+		"backgroundImage": "/sketchbook.jpg",
+		"coverImage": {
+			"src": "/highseas-cover.png",
+			"width": 1600,
+			"height": 900
+		},
+		"description": "Demonstrating company values and showcasing the projects of a Bay Area consulting company",
+		"handle": "high-seas",
+		"sections": [
+			{
+				"background": "light",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "two-column",
+						"content": {
+							"col1": [
+								{
+									"type": "text",
+									"title": "Project Overview",
+									"content": [
+										"In my role as a frontend software engineer, I played a pivotal role in developing the portfolio website for High Seas Consulting. The objective was to create a modern, user-friendly website that not only showcased the company's expertise but also engaged clients and prospects through interactive elements and case studies."
+									]
+								},
+								{
+									"type": "text",
+									"title": "My Role",
+									"content": [
+										"As a key member of the **frontend development** team, my responsibilities included implementing aspects of the frontend, micro-interactions, and navigation of the portfolio website, and collaborating closely with the design team and owners at High Seas."
+									]
+								}
+							],
+							"col2": [
+								{
+									"type": "unordered-list",
+									"title": "Objectives",
+									"content": [
+										"**Dynamic Experience:** Develop a visually appealing and dynamic website to effectively showcase High Seas' range of consulting services and success stories.",
+										"**Marketability:** Enhance user engagement through interactive features, encouraging clients and prospects to explore the company's portfolio.",
+										"**Brand Consistency:** Ensure the website reflects the company's brand identity, values, and professionalism."
+									]
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"background": "dark",
+				"type": "container",
+				"center": true,
+				"blocks": [
+					{
+						"type": "ordered-list",
+						"title": "Challenges",
+						"content": [
+							"**Outdated Website:** The existing website lacked modern design elements and interactivity, failing to effectively represent the company's innovative approach.",
+							"**Limited User Engagement:** Users were not spending much time on the website, and the bounce rate was higher than desired.",
+							"**Inconsistency:** The previous website did not consistently convey the brand's identity, causing a potential disconnect with clients."
+						]
+					}
+				]
+			},
+			{
+				"type": "header",
+				"title": "Solution"
+			},
+			{
+				"background": "light",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "text-image",
+						"title": "Key Contributions",
+						"content": [
+							{
+								"text": [
+									"**Subtle Micro-interactions**",
+									"I implemented subtle micro-interactions in the form of hover effects, animations, and transitions throughout the portfolio site.",
+									"Small details like this fit the design values and outlook of the design and engineering teams across the company."
+								],
+								"image": {
+									"alt": "High Seas interaction screenshots",
+									"src": {
+										"light": "/highseas-interactions.gif"
+									},
+									"width": 2160,
+									"height": 1620
+								}
+							},
+							{
+								"text": [
+									"**Dynamic Pages & Case Studies**",
+									"I contributed to the development of vibrant, dynamic pages for marketing and showcases of project case studies.",
+									"The design ethos of High Seas is a combination of cutting-edge tech with a talented eye for design, and the pages across the site demonstrate that well."
+								],
+								"image": {
+									"alt": "High Seas page screenshots",
+									"src": {
+										"light": "/highseas-pages.png"
+									},
+									"width": 2160,
+									"height": 1620
+								}
+							},
+							{
+								"text": [
+									"**Increased Brand Awareness**",
+									"The collaboration between designers, developers, and product team members resulted in a cohesive site that truly showcased the values and skill sets of High Seas."
+								],
+								"image": {
+									"alt": "High Seas landing screenshots",
+									"src": {
+										"light": "/highseas-landing.png"
+									},
+									"width": 2160,
+									"height": 1620
+								}
+							}
+						]
+					},
+					{
+						"type": "image-blocks",
+						"title": "Technology Highlights",
+						"content": [
+							{
+								"href": "https://react.dev",
+								"image": {
+									"alt": "React logo",
+									"src": {
+										"light": "/react_light.png"
+									},
+									"width": 720,
+									"height": 405
+								},
+								"title": "Powerful JavaScript Framework",
+								"text": "We chose to build the portfolio site using React because of its strengths with building dynamic user interfaces"
+							},
+							{
+								"href": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+								"image": {
+									"alt": "CSS logo",
+									"src": {
+										"light": "/css_light.png",
+										"dark": "/css_dark.png"
+									},
+									"width": 720,
+									"height": 405
+								},
+								"title": "Meaningful Interactions",
+								"text": "All micro-interactions and animations were achieved with simple CSS rules, reducing bundle size and the need for unnecessary JavaScript"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "header",
+				"title": "Results & Impact"
+			},
+			{
+				"background": "light",
+				"type": "container",
+				"center": true,
+				"blocks": [
+					{
+						"type": "text",
+						"title": "Impact",
+						"content": [
+							"The revamped portfolio website successfully reaffirmed High Seas as an innovative and dynamic consulting firm, leading to increased client inquiries and engagements.",
+							"The case studies successfully showcased their work while also demonstrating the strong design and development chops that their employees had to offer."
+						]
+					}
+				]
+			},
+			{
+				"background": "dark",
+				"type": "container",
+				"blocks": [
+					{
+						"type": "two-column",
+						"content": {
+							"col1": [
+								{
+									"type": "text",
+									"title": "Reflection",
+									"content": [
+										"Building the portfolio website for High Seas was a collaborative effort that showcased the transformative impact of a well-designed and interactive online presence. As a frontend developer, this project allowed me to leverage my technical expertise to create a website that not only met the project objectives while contributing to the company's success in the competitive consulting industry."
+									]
+								}
+							],
+							"col2": [
+								{
+									"type": "unordered-list",
+									"title": "Lessons Learned",
+									"content": [
+										"**Pixel-Pushing Provides Value:** Attention to detail provides a ton of value when it comes to projects related to highlighting marketable design sensibilities",
+										"**Subtle Interactions are Impactful:** Implementing many consistent, small interactions across a website have a large impact on the overall user experience"
+									]
+								},
+								{
+									"type": "text",
+									"title": "Future Recommendations",
+									"content": [
+										"For future enhancements, I recommend exploring opportunities for integrating analytics tools to gather deeper insights into user behavior on the website."
+									]
+								}
+							]
+						}
+					}
+				]
+			}
+		],
+		"website": {
+			"href": "https://highseas.com",
+			"text": "Visit highseas.com"
+		},
+		"tier": "secondary",
+		"status": "published",
+		"company": "High Seas Consulting",
+		"role": "Software Developer",
+		"year": "2016 - 2018",
+		"tags": [
+			"Agency Site",
+			"Interactive UI",
+			"Web Animations"
 		]
 	},
 	{
@@ -2795,6 +3005,17 @@
 		"website": {
 			"href": "https://github.com/IanSmith89/portfolio",
 			"text": "View Code on GitHub"
-		}
+		},
+		"tier": "secondary",
+		"status": "published",
+		"company": "Personal Project",
+		"role": "Design Engineer",
+		"year": "2024 - 2026",
+		"tags": [
+			"Art Direction",
+			"Collage Engine",
+			"Next.js",
+			"Tailwind CSS"
+		]
 	}
 ]
